@@ -1,0 +1,70 @@
+Spark 3.5.8 / Iceberg Spark runtime 1.10.1 / SQLite JDBC 3.50.3.0
+
+SELECT snapshot_id, parent_id, operation
+FROM lake.vacancies.gold.snapshots
+ORDER BY committed_at, snapshot_id;
++-------------------+------------------+---------+
+|snapshot_id        |parent_id         |operation|
++-------------------+------------------+---------+
+|980793776173662509 |NULL              |append   |
+|1161390410487597642|980793776173662509|overwrite|
++-------------------+------------------+---------+
+
+
+SELECT name, type, snapshot_id
+FROM lake.vacancies.gold.refs
+ORDER BY name;
++----+------+-------------------+
+|name|type  |snapshot_id        |
++----+------+-------------------+
+|hw3 |TAG   |980793776173662509 |
+|main|BRANCH|1161390410487597642|
++----+------+-------------------+
+
+
+SELECT 'hw3' AS version, stack_size, count(*) AS stacks, count(median_salary) AS medians
+FROM lake.vacancies.gold VERSION AS OF 'hw3'
+GROUP BY stack_size
+UNION ALL
+SELECT 'current', stack_size, count(*), count(median_salary)
+FROM lake.vacancies.gold
+GROUP BY stack_size
+ORDER BY version, stack_size;
++-------+----------+------+-------+
+|version|stack_size|stacks|medians|
++-------+----------+------+-------+
+|current|1         |1376  |86     |
+|current|2         |20802 |539    |
+|current|3         |137413|1340   |
+|hw3    |1         |1376  |48     |
+|hw3    |2         |20802 |207    |
+|hw3    |3         |137413|504    |
++-------+----------+------+-------+
+
+
+WITH old AS (SELECT * FROM lake.vacancies.gold VERSION AS OF 'hw3'),
+ranked AS (
+    SELECT c.stack_size, c.skills, c.vacancies, c.n_salary,
+           h.median_salary AS hw3_median, c.median_salary AS current_median,
+           row_number() OVER (PARTITION BY c.stack_size ORDER BY c.vacancies DESC, c.skills) AS pos
+    FROM lake.vacancies.gold c
+    JOIN old h ON c.stack_size = h.stack_size AND c.skills = h.skills
+    WHERE h.median_salary IS NULL AND c.median_salary IS NOT NULL
+)
+SELECT stack_size, skills, vacancies, n_salary, hw3_median, current_median
+FROM ranked
+WHERE pos <= 3
+ORDER BY stack_size, pos;
++----------+----------------------------------------+---------+--------+----------+--------------+
+|stack_size|skills                                  |vacancies|n_salary|hw3_median|current_median|
++----------+----------------------------------------+---------+--------+----------+--------------+
+|1         |[Тестирование]                          |137      |17      |NULL      |180000.0      |
+|1         |[JPA]                                   |128      |21      |NULL      |182700.0      |
+|1         |[Selenium]                              |124      |18      |NULL      |240000.0      |
+|2         |[Hibernate ORM, Kafka]                  |144      |28      |NULL      |250000.0      |
+|2         |[Java, React]                           |142      |23      |NULL      |170000.0      |
+|2         |[Kotlin, Kubernetes]                    |142      |16      |NULL      |282500.0      |
+|3         |[Java, SQL, ООП]                        |174      |28      |NULL      |182700.0      |
+|3         |[Kafka, PostgreSQL, RabbitMQ]           |171      |18      |NULL      |287500.0      |
+|3         |[PostgreSQL, RabbitMQ, Spring Framework]|171      |23      |NULL      |250000.0      |
++----------+----------------------------------------+---------+--------+----------+--------------+

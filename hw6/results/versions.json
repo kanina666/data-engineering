@@ -1,0 +1,111 @@
+{
+  "tag": "hw3",
+  "hw3_snapshot_id": 980793776173662509,
+  "current_snapshot_id": 1161390410487597642,
+  "silver_snapshot_id": 1260803107141810243,
+  "silver_rows": 7206,
+  "silver_sha256": "87e13525658549cc5bb0f7831b5882a528c23e1e2d8754294b1e6790cf347a1a",
+  "hw3_sha256": "0b593c5b1fa7fd4bb764ce93e44ca5714dfff071fb0d6d047cc0afacba839d80",
+  "current_sha256": "87f426cce3a0067f9b5f33e5edbc3e445e0dd0c7ce20fa02590b1ced3d8dc176",
+  "counts_unchanged": true,
+  "old_medians_unchanged": true,
+  "new_medians_only_for_10_to_29": true,
+  "by_stack_size": {
+    "1": {
+      "stacks": 1376,
+      "hw3_medians": 48,
+      "current_medians": 86,
+      "new_medians": 38,
+      "examples": [
+        {
+          "stack_size": 1,
+          "skills": "[\"Тестирование\"]",
+          "vacancies": 137,
+          "n_salary": 17,
+          "hw3_median": null,
+          "current_median": 180000.0
+        },
+        {
+          "stack_size": 1,
+          "skills": "[\"JPA\"]",
+          "vacancies": 128,
+          "n_salary": 21,
+          "hw3_median": null,
+          "current_median": 182700.0
+        },
+        {
+          "stack_size": 1,
+          "skills": "[\"Selenium\"]",
+          "vacancies": 124,
+          "n_salary": 18,
+          "hw3_median": null,
+          "current_median": 240000.0
+        }
+      ]
+    },
+    "2": {
+      "stacks": 20802,
+      "hw3_medians": 207,
+      "current_medians": 539,
+      "new_medians": 332,
+      "examples": [
+        {
+          "stack_size": 2,
+          "skills": "[\"Hibernate ORM\", \"Kafka\"]",
+          "vacancies": 144,
+          "n_salary": 28,
+          "hw3_median": null,
+          "current_median": 250000.0
+        },
+        {
+          "stack_size": 2,
+          "skills": "[\"Java\", \"React\"]",
+          "vacancies": 142,
+          "n_salary": 23,
+          "hw3_median": null,
+          "current_median": 170000.0
+        },
+        {
+          "stack_size": 2,
+          "skills": "[\"Kotlin\", \"Kubernetes\"]",
+          "vacancies": 142,
+          "n_salary": 16,
+          "hw3_median": null,
+          "current_median": 282500.0
+        }
+      ]
+    },
+    "3": {
+      "stacks": 137413,
+      "hw3_medians": 504,
+      "current_medians": 1340,
+      "new_medians": 836,
+      "examples": [
+        {
+          "stack_size": 3,
+          "skills": "[\"Java\", \"SQL\", \"ООП\"]",
+          "vacancies": 174,
+          "n_salary": 28,
+          "hw3_median": null,
+          "current_median": 182700.0
+        },
+        {
+          "stack_size": 3,
+          "skills": "[\"Kafka\", \"PostgreSQL\", \"RabbitMQ\"]",
+          "vacancies": 171,
+          "n_salary": 18,
+          "hw3_median": null,
+          "current_median": 287500.0
+        },
+        {
+          "stack_size": 3,
+          "skills": "[\"PostgreSQL\", \"RabbitMQ\", \"Spring Framework\"]",
+          "vacancies": 171,
+          "n_salary": 23,
+          "hw3_median": null,
+          "current_median": 250000.0
+        }
+      ]
+    }
+  }
+}

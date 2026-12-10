@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-12-10",
+  "segment_rows_before": 7206,
+  "invalid_id": 0,
+  "invalid_publication": 0,
+  "future_publication": 0,
+  "empty_skills": 2336,
+  "unparseable_salary_bound": 0,
+  "non_rur_with_amount": 57,
+  "out_of_range_rur_net": 6,
+  "inverted_salary_bounds": 0,
+  "drop_row": 0,
+  "silver_rows": 7206,
+  "distinct_ids": 7206,
+  "malformed_normalized_arrays": 0,
+  "vacancies_with_salary": 1386,
+  "vacancies_with_skills": 4870,
+  "vacancies_with_skills_and_salary": 1074,
+  "vacancies_with_skills_without_salary": 3796,
+  "segment_median_with_skills": 193200.0,
+  "duplicate_ids": 0
+}
