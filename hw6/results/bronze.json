@@ -1,0 +1,161 @@
+{
+  "source_file": "it_vacancies_2024.csv",
+  "source_bytes": 847619384,
+  "source_md5": "45041a115287e29b41fc8f82818ec5a6",
+  "encoding": "UTF-8",
+  "delimiter": ",",
+  "quote": "\"",
+  "csv_records": 229388,
+  "records_with_line_breaks": 0,
+  "iceberg_records": 229388,
+  "parquet_files": 29,
+  "file_formats": [
+    "PARQUET"
+  ],
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "id": 1,
+        "name": "source",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 2,
+        "name": "vacancy_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 3,
+        "name": "status",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 4,
+        "name": "snapshot_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 5,
+        "name": "published_at",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 6,
+        "name": "area",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 7,
+        "name": "employer_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 8,
+        "name": "employer_inn",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 9,
+        "name": "employer_ogrn",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 10,
+        "name": "employer_name",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 11,
+        "name": "name",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 12,
+        "name": "role",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 13,
+        "name": "sphere",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 14,
+        "name": "salary_from",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 15,
+        "name": "salary_to",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 16,
+        "name": "currency",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 17,
+        "name": "gross",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 18,
+        "name": "experience",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 19,
+        "name": "schedule",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 20,
+        "name": "employment",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 21,
+        "name": "key_skills",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 22,
+        "name": "description",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 23,
+        "name": "url",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "schema-id": 0,
+    "identifier-field-ids": []
+  },
+  "snapshot_id": 7185057976395338829
+}

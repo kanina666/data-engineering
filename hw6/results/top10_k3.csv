@@ -1,0 +1,11 @@
+skills,hw3_rank,gold_rank,hw3_vacancies,gold_vacancies,hw3_n_salary,gold_n_salary,hw3_median_salary,gold_median_salary
+"[""Java"", ""PostgreSQL"", ""Spring Framework""]",1,1,1098,1098,358,358,115000.0,115000.0
+"[""Git"", ""Java"", ""Spring Framework""]",2,2,628,628,203,203,170000.0,170000.0
+"[""Java"", ""SQL"", ""Spring Framework""]",3,3,565,565,149,149,225000.0,225000.0
+"[""Git"", ""Java"", ""PostgreSQL""]",4,4,552,552,222,222,170000.0,170000.0
+"[""Hibernate ORM"", ""Java"", ""Spring Framework""]",5,5,546,546,231,231,65250.0,65250.0
+"[""Java"", ""Kafka"", ""PostgreSQL""]",6,6,524,524,96,96,240000.0,240000.0
+"[""Java"", ""Kafka"", ""Spring Framework""]",7,7,510,510,75,75,240000.0,240000.0
+"[""Java"", ""PostgreSQL"", ""Spring Boot""]",8,8,493,493,116,116,250000.0,250000.0
+"[""Git"", ""Java"", ""SQL""]",9,9,477,477,139,139,200000.0,200000.0
+"[""Java"", ""PostgreSQL"", ""SQL""]",10,10,438,438,138,138,200000.0,200000.0

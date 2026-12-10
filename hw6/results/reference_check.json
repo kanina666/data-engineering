@@ -1,0 +1,35 @@
+{
+  "1": {
+    "reference_sha256": "b992616a33f5944157c9cac8ddb6c75b455dfb7253c708259ffe0ccfd5f49906",
+    "reference_stacks": 1376,
+    "gold_stacks": 1376,
+    "total_vacancies_across_stacks": 32642,
+    "count_mismatches": 0,
+    "median_mismatches": 0,
+    "top10_positions_match": true,
+    "available_gold_medians": 48,
+    "mismatch_examples": []
+  },
+  "2": {
+    "reference_sha256": "47cf46f28ebcd12878f7f98f492ccc7b7ef24153ca5567154eaf2910a859fed8",
+    "reference_stacks": 20802,
+    "gold_stacks": 20802,
+    "total_vacancies_across_stacks": 129227,
+    "count_mismatches": 0,
+    "median_mismatches": 0,
+    "top10_positions_match": true,
+    "available_gold_medians": 207,
+    "mismatch_examples": []
+  },
+  "3": {
+    "reference_sha256": "3f61861416bb0f801b407f032e19f005692874a87cd424ebca05d7bb702801c2",
+    "reference_stacks": 137413,
+    "gold_stacks": 137413,
+    "total_vacancies_across_stacks": 411399,
+    "count_mismatches": 0,
+    "median_mismatches": 0,
+    "top10_positions_match": true,
+    "available_gold_medians": 504,
+    "mismatch_examples": []
+  }
+}

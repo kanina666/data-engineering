@@ -1,0 +1,1207 @@
+stack_size,skills,vacancies,n_salary,hw3_median,current_median
+1,"[""Тестирование""]",137,17,,180000.0
+1,"[""JPA""]",128,21,,182700.0
+1,"[""Selenium""]",124,18,,240000.0
+1,"[""MS SQL""]",116,16,,211900.0
+1,"[""XML""]",105,28,,200000.0
+1,"[""OpenShift""]",98,19,,240000.0
+1,"[""Angular""]",94,16,,185000.0
+1,"[""Gitlab""]",87,19,,174000.0
+1,"[""Микросервисная архитектура""]",81,11,,261000.0
+1,"[""Python""]",79,27,,150000.0
+1,"[""Управление командой""]",78,13,,300000.0
+1,"[""Базы данных""]",72,13,,80040.0
+1,"[""JDBC""]",70,22,,266150.0
+1,"[""JSON API""]",68,19,,175000.0
+1,"[""CSS""]",65,17,,105000.0
+1,"[""Spring Data""]",65,20,,185000.0
+1,"[""Spring Cloud""]",63,19,,235000.0
+1,"[""Автоматизированное тестирование""]",63,17,,235000.0
+1,"[""HTTP""]",61,19,,150000.0
+1,"[""СУБД""]",59,11,,75000.0
+1,"[""SOLID""]",56,17,,190000.0
+1,"[""Android""]",55,21,,160000.0
+1,"[""Apache Tomcat""]",55,14,,212230.0
+1,"[""Java 11""]",52,13,,270000.0
+1,"[""Mockito""]",50,20,,237500.0
+1,"[""Intellij IDEA""]",49,14,,130000.0
+1,"[""Swagger""]",48,23,,215000.0
+1,"[""Atlassian Confluence""]",47,11,,200000.0
+1,"[""ELK""]",47,10,,275500.0
+1,"[""JSON""]",44,13,,200000.0
+1,"[""Liquibase""]",41,12,,155000.0
+1,"[""Backend""]",40,11,,300000.0
+1,"[""TypeScript""]",37,21,,180000.0
+1,"[""Разработка ПО""]",37,10,,250000.0
+1,"[""Postgres""]",36,16,,210000.0
+1,"[""Grafana""]",34,14,,290000.0
+1,"[""C#""]",28,10,,132687.5
+1,"[""Удаленная работа""]",18,10,,262250.0
+2,"[""Hibernate ORM"", ""Kafka""]",144,28,,250000.0
+2,"[""Java"", ""React""]",142,23,,170000.0
+2,"[""Kotlin"", ""Kubernetes""]",142,16,,282500.0
+2,"[""Java"", ""Тестирование""]",131,13,,180000.0
+2,"[""CI/CD"", ""Java""]",126,25,,265350.0
+2,"[""Java"", ""REST API""]",123,28,,195000.0
+2,"[""REST"", ""Spring Boot""]",117,29,,250000.0
+2,"[""API"", ""SQL""]",115,29,,150000.0
+2,"[""Java"", ""Selenium""]",115,17,,250000.0
+2,"[""JPA"", ""Java""]",112,16,,181350.0
+2,"[""Java"", ""MS SQL""]",112,14,,195000.0
+2,"[""Kubernetes"", ""RabbitMQ""]",109,22,,285000.0
+2,"[""Java"", ""Scrum""]",107,25,,205000.0
+2,"[""API"", ""REST""]",106,14,,245000.0
+2,"[""Docker"", ""Linux""]",105,28,,152250.0
+2,"[""Kotlin"", ""RabbitMQ""]",102,21,,300000.0
+2,"[""Git"", ""Maven""]",101,28,,195000.0
+2,"[""JavaScript"", ""React""]",98,12,,185000.0
+2,"[""Gradle"", ""Spring Framework""]",96,26,,228375.0
+2,"[""Git"", ""Gradle""]",95,17,,217500.0
+2,"[""Java SE"", ""PostgreSQL""]",95,17,,105000.0
+2,"[""Angular"", ""Java""]",93,16,,185000.0
+2,"[""Gradle"", ""PostgreSQL""]",92,22,,251150.0
+2,"[""SOAP"", ""SQL""]",92,25,,200000.0
+2,"[""Java"", ""XML""]",91,23,,200000.0
+2,"[""Maven"", ""Spring Framework""]",91,23,,220000.0
+2,"[""Java"", ""OpenShift""]",89,19,,240000.0
+2,"[""API"", ""Git""]",88,24,,150000.0
+2,"[""Apache Maven"", ""Kafka""]",85,21,,250000.0
+2,"[""Docker"", ""Gradle""]",84,21,,275000.0
+2,"[""Maven"", ""PostgreSQL""]",84,21,,240000.0
+2,"[""Microservices"", ""Spring Framework""]",84,19,,300000.0
+2,"[""MongoDB"", ""PostgreSQL""]",84,20,,217500.0
+2,"[""Apache Kafka"", ""Kubernetes""]",83,28,,290000.0
+2,"[""Apache Kafka"", ""Docker""]",82,27,,252300.0
+2,"[""JPA"", ""SQL""]",81,17,,200000.0
+2,"[""SOAP"", ""Spring Framework""]",81,21,,200000.0
+2,"[""Gitlab"", ""Java""]",79,15,,180000.0
+2,"[""HTML"", ""JavaScript""]",79,12,,157500.0
+2,"[""PostgreSQL"", ""SOAP""]",79,25,,200000.0
+2,"[""Spring Boot"", ""ООП""]",78,12,,165000.0
+2,"[""Hibernate"", ""Kafka""]",77,24,,270500.0
+2,"[""Java"", ""Управление командой""]",77,13,,300000.0
+2,"[""Git"", ""REST API""]",76,20,,162000.0
+2,"[""Kubernetes"", ""Spring""]",76,16,,375000.0
+2,"[""QA"", ""SQL""]",76,17,,145000.0
+2,"[""Kafka"", ""Redis""]",74,13,,250000.0
+2,"[""ORACLE"", ""SQL""]",74,21,,200000.0
+2,"[""Spring"", ""Spring Framework""]",74,15,,348000.0
+2,"[""Scrum"", ""Spring Framework""]",73,12,,200000.0
+2,"[""Git"", ""Java SE""]",72,29,,225000.0
+2,"[""Maven"", ""Spring Boot""]",72,27,,220000.0
+2,"[""Microservices"", ""PostgreSQL""]",72,18,,317500.0
+2,"[""MongoDB"", ""Spring Framework""]",72,24,,225000.0
+2,"[""ORACLE"", ""Spring Boot""]",72,18,,241475.0
+2,"[""REST API"", ""SQL""]",72,21,,174000.0
+2,"[""Docker"", ""JUnit""]",71,19,,250000.0
+2,"[""Git"", ""JPA""]",71,16,,182700.0
+2,"[""API"", ""QA""]",70,11,,135000.0
+2,"[""Apache Maven"", ""JUnit""]",70,18,,200000.0
+2,"[""Docker"", ""Microservices""]",70,21,,287100.0
+2,"[""Kubernetes"", ""REST""]",70,28,,265500.0
+2,"[""Git"", ""SOAP""]",69,23,,215000.0
+2,"[""Hibernate"", ""Spring""]",69,24,,210000.0
+2,"[""Java"", ""Базы данных""]",69,13,,80040.0
+2,"[""Java SE"", ""SQL""]",69,21,,200000.0
+2,"[""REST"", ""RabbitMQ""]",69,12,,272500.0
+2,"[""Gradle"", ""SQL""]",68,21,,230000.0
+2,"[""Gradle"", ""Spring Boot""]",68,17,,250000.0
+2,"[""Apache Kafka"", ""Git""]",67,19,,235000.0
+2,"[""JUnit"", ""Spring Boot""]",67,23,,150000.0
+2,"[""Jenkins"", ""SQL""]",67,16,,272500.0
+2,"[""Microservices"", ""Spring Boot""]",67,21,,300000.0
+2,"[""PostgreSQL"", ""REST API""]",66,14,,159172.5
+2,"[""JSON API"", ""Java""]",65,18,,187500.0
+2,"[""Java"", ""Python""]",65,23,,150000.0
+2,"[""Jenkins"", ""Kafka""]",65,15,,300000.0
+2,"[""RabbitMQ"", ""Spring""]",65,15,,300000.0
+2,"[""CI/CD"", ""Spring Framework""]",64,15,,239250.0
+2,"[""Jenkins"", ""PostgreSQL""]",64,15,,270000.0
+2,"[""JavaScript"", ""SQL""]",63,14,,165150.0
+2,"[""MongoDB"", ""Spring Boot""]",63,13,,250000.0
+2,"[""REST"", ""ООП""]",63,16,,212500.0
+2,"[""Apache Kafka"", ""SQL""]",62,22,,220000.0
+2,"[""JPA"", ""Spring Framework""]",62,18,,182700.0
+2,"[""Java"", ""Автоматизированное тестирование""]",62,16,,240000.0
+2,"[""Kafka"", ""Microservices""]",62,18,,290000.0
+2,"[""Kotlin"", ""Spring""]",62,17,,300000.0
+2,"[""REST"", ""Spring""]",62,20,,300000.0
+2,"[""Atlassian Jira"", ""Spring Framework""]",61,18,,212500.0
+2,"[""Jenkins"", ""Spring Framework""]",61,14,,270000.0
+2,"[""Maven"", ""SQL""]",61,20,,202500.0
+2,"[""SQL"", ""XML""]",61,18,,200000.0
+2,"[""JUnit"", ""Kafka""]",60,12,,233750.0
+2,"[""Redis"", ""Spring Boot""]",60,16,,235000.0
+2,"[""Spring Framework"", ""Английский язык""]",60,13,,250000.0
+2,"[""Atlassian Jira"", ""PostgreSQL""]",59,21,,190000.0
+2,"[""Apache Kafka"", ""RabbitMQ""]",58,21,,280000.0
+2,"[""CSS"", ""Java""]",58,14,,100000.0
+2,"[""JPA"", ""PostgreSQL""]",58,15,,180000.0
+2,"[""Linux"", ""REST""]",58,25,,200000.0
+2,"[""Apache Maven"", ""REST""]",57,26,,225000.0
+2,"[""Docker"", ""ООП""]",57,13,,200000.0
+2,"[""Java"", ""Spring Cloud""]",56,17,,235000.0
+2,"[""Kafka"", ""OpenShift""]",56,10,,215000.0
+2,"[""OpenShift"", ""Spring Framework""]",56,10,,215000.0
+2,"[""QA"", ""Тестирование""]",56,10,,246250.0
+2,"[""Docker"", ""ORACLE""]",55,12,,272500.0
+2,"[""Atlassian Jira"", ""SQL""]",54,19,,175000.0
+2,"[""Docker"", ""Jenkins""]",54,13,,200000.0
+2,"[""Gradle"", ""Kafka""]",54,14,,295000.0
+2,"[""Java"", ""Spring Data""]",54,17,,185000.0
+2,"[""Linux"", ""Spring Boot""]",54,19,,185000.0
+2,"[""REST API"", ""Spring Boot""]",54,15,,150000.0
+2,"[""Spring Boot"", ""Микросервисная архитектура""]",54,10,,255500.0
+2,"[""Apache Kafka"", ""Apache Maven""]",53,22,,200000.0
+2,"[""HTTP"", ""Java""]",53,17,,150000.0
+2,"[""Java"", ""СУБД""]",53,11,,75000.0
+2,"[""Kafka"", ""Linux""]",53,15,,200000.0
+2,"[""Kafka"", ""SOAP""]",53,16,,225000.0
+2,"[""CI/CD"", ""PostgreSQL""]",52,13,,280000.0
+2,"[""Docker"", ""Redis""]",52,19,,200000.0
+2,"[""Kafka"", ""ООП""]",52,11,,205000.0
+2,"[""Apache Maven"", ""Linux""]",51,15,,187050.0
+2,"[""Apache Tomcat"", ""Java""]",51,13,,224460.0
+2,"[""Elasticsearch"", ""PostgreSQL""]",51,26,,280000.0
+2,"[""HTML"", ""SQL""]",51,22,,150000.0
+2,"[""Hibernate"", ""REST""]",51,23,,250000.0
+2,"[""Hibernate ORM"", ""JUnit""]",51,15,,180000.0
+2,"[""JDBC"", ""Java""]",51,16,,265000.0
+2,"[""Java EE"", ""SQL""]",51,14,,210000.0
+2,"[""SQL"", ""Английский язык""]",51,21,,152250.0
+2,"[""CI/CD"", ""SQL""]",50,15,,250000.0
+2,"[""JSON API"", ""SQL""]",50,15,,250000.0
+2,"[""Java"", ""SOLID""]",50,13,,200000.0
+2,"[""Java Core"", ""SQL""]",50,20,,224730.0
+2,"[""Java EE"", ""Java SE""]",50,14,,222500.0
+2,"[""REST"", ""XML""]",50,21,,200000.0
+2,"[""Git"", ""XML""]",49,13,,200000.0
+2,"[""Gradle"", ""JUnit""]",49,13,,250000.0
+2,"[""Hibernate"", ""JUnit""]",49,23,,180000.0
+2,"[""Hibernate"", ""Kubernetes""]",49,22,,285000.0
+2,"[""Kotlin"", ""Linux""]",49,14,,163625.0
+2,"[""Kubernetes"", ""Microservices""]",49,17,,300000.0
+2,"[""Docker"", ""Maven""]",48,14,,262500.0
+2,"[""Docker"", ""MySQL""]",48,28,,262500.0
+2,"[""Git"", ""MongoDB""]",48,15,,174000.0
+2,"[""Git"", ""Английский язык""]",48,14,,152250.0
+2,"[""Java"", ""Swagger""]",48,23,,215000.0
+2,"[""JavaScript"", ""PostgreSQL""]",48,12,,167650.0
+2,"[""PostgreSQL"", ""Scrum""]",48,17,,200000.0
+2,"[""API"", ""PostgreSQL""]",47,13,,152250.0
+2,"[""Docker"", ""Elasticsearch""]",47,28,,260000.0
+2,"[""Hibernate"", ""Maven""]",47,21,,250000.0
+2,"[""Hibernate ORM"", ""Linux""]",47,15,,225000.0
+2,"[""Jenkins"", ""Spring Boot""]",47,14,,270000.0
+2,"[""Docker"", ""MongoDB""]",46,15,,200000.0
+2,"[""SQL"", ""Базы данных""]",46,12,,80040.0
+2,"[""Spring Boot"", ""Spring Data""]",46,13,,185000.0
+2,"[""CSS"", ""SQL""]",45,11,,90000.0
+2,"[""Gradle"", ""Hibernate""]",45,18,,250000.0
+2,"[""REST API"", ""Spring Framework""]",45,11,,130000.0
+2,"[""Spring Framework"", ""XML""]",45,15,,190000.0
+2,"[""API"", ""Docker""]",44,11,,180000.0
+2,"[""Java"", ""Mockito""]",44,19,,235000.0
+2,"[""Java SE"", ""REST""]",44,14,,267500.0
+2,"[""Kotlin"", ""ORACLE""]",44,19,,230000.0
+2,"[""Maven"", ""REST""]",44,10,,300000.0
+2,"[""CI/CD"", ""Git""]",43,16,,200000.0
+2,"[""Linux"", ""ООП""]",43,18,,175000.0
+2,"[""PostgreSQL"", ""React""]",43,13,,170000.0
+2,"[""Atlassian Confluence"", ""Java""]",42,10,,207500.0
+2,"[""Docker"", ""SOAP""]",42,20,,207500.0
+2,"[""Elasticsearch"", ""Spring Boot""]",42,25,,260000.0
+2,"[""Gradle"", ""Maven""]",42,10,,325000.0
+2,"[""MongoDB"", ""SQL""]",42,12,,250000.0
+2,"[""NoSQL"", ""Spring Framework""]",42,17,,217500.0
+2,"[""PostgreSQL"", ""Английский язык""]",42,17,,185000.0
+2,"[""Apache Kafka"", ""Kotlin""]",41,11,,290000.0
+2,"[""Apache Maven"", ""RabbitMQ""]",41,17,,300000.0
+2,"[""CI/CD"", ""Docker""]",41,13,,235000.0
+2,"[""Kafka"", ""Maven""]",41,13,,300000.0
+2,"[""Microservices"", ""SQL""]",41,14,,250000.0
+2,"[""MySQL"", ""SQL""]",41,21,,250000.0
+2,"[""Redis"", ""SQL""]",41,25,,250000.0
+2,"[""API"", ""Linux""]",40,10,,152250.0
+2,"[""Apache Maven"", ""Hibernate""]",40,20,,233750.0
+2,"[""Backend"", ""Java""]",40,11,,300000.0
+2,"[""Git"", ""Scrum""]",40,22,,195000.0
+2,"[""JUnit"", ""REST""]",40,12,,250000.0
+2,"[""Java EE"", ""Kafka""]",40,11,,225000.0
+2,"[""PostgreSQL"", ""XML""]",40,17,,190000.0
+2,"[""Apache Kafka"", ""Hibernate""]",39,16,,285000.0
+2,"[""Gradle"", ""Kotlin""]",39,17,,150000.0
+2,"[""Gradle"", ""REST""]",39,10,,345750.0
+2,"[""Java"", ""Liquibase""]",39,12,,155000.0
+2,"[""NoSQL"", ""SQL""]",39,15,,200000.0
+2,"[""REST"", ""Redis""]",39,16,,234900.0
+2,"[""React"", ""SQL""]",39,12,,150000.0
+2,"[""MySQL"", ""Spring Boot""]",38,27,,250000.0
+2,"[""Spring Boot"", ""Spring Cloud""]",38,12,,285000.0
+2,"[""Spring Framework"", ""Swagger""]",38,19,,215000.0
+2,"[""Android"", ""Java""]",37,19,,160000.0
+2,"[""Atlassian Jira"", ""Kafka""]",37,10,,217500.0
+2,"[""Elasticsearch"", ""Git""]",37,16,,250000.0
+2,"[""Git"", ""NoSQL""]",37,23,,217500.0
+2,"[""Hibernate ORM"", ""JPA""]",37,13,,180000.0
+2,"[""JUnit"", ""Mockito""]",37,14,,207500.0
+2,"[""Java"", ""Разработка ПО""]",37,10,,250000.0
+2,"[""Java Core"", ""Kafka""]",37,12,,220000.0
+2,"[""MS SQL"", ""PostgreSQL""]",37,12,,251150.0
+2,"[""Maven"", ""ORACLE""]",37,13,,220000.0
+2,"[""React"", ""Spring Framework""]",37,13,,170000.0
+2,"[""Docker"", ""Java SE""]",36,11,,255000.0
+2,"[""Hibernate"", ""ORACLE""]",36,12,,200000.0
+2,"[""Kotlin"", ""MongoDB""]",36,10,,225000.0
+2,"[""NoSQL"", ""PostgreSQL""]",35,20,,250000.0
+2,"[""PostgreSQL"", ""Swagger""]",35,14,,200000.0
+2,"[""Apache Maven"", ""Kubernetes""]",34,12,,300000.0
+2,"[""Atlassian Jira"", ""Spring Boot""]",34,12,,230000.0
+2,"[""CSS"", ""HTML""]",34,15,,100000.0
+2,"[""Docker"", ""Java Core""]",34,12,,197000.0
+2,"[""Git"", ""HTML""]",34,13,,150000.0
+2,"[""MySQL"", ""RabbitMQ""]",34,25,,250000.0
+2,"[""NoSQL"", ""Spring Boot""]",34,19,,250000.0
+2,"[""ORACLE"", ""REST""]",34,11,,200000.0
+2,"[""Atlassian Jira"", ""Docker""]",33,13,,190000.0
+2,"[""Gradle"", ""Kubernetes""]",33,10,,325000.0
+2,"[""Hibernate ORM"", ""SOAP""]",33,13,,200000.0
+2,"[""JSON"", ""SQL""]",33,13,,200000.0
+2,"[""Maven"", ""Spring""]",33,12,,275000.0
+2,"[""Scrum"", ""Spring Boot""]",33,12,,190000.0
+2,"[""Apache Maven"", ""Java SE""]",32,15,,300000.0
+2,"[""Git"", ""Microservices""]",32,12,,285000.0
+2,"[""Grafana"", ""Java""]",32,14,,290000.0
+2,"[""Hibernate"", ""RabbitMQ""]",32,10,,300000.0
+2,"[""Hibernate ORM"", ""Maven""]",32,11,,200000.0
+2,"[""Kotlin"", ""MySQL""]",32,17,,300000.0
+2,"[""Kubernetes"", ""Linux""]",32,14,,179437.5
+2,"[""Microservices"", ""REST""]",32,18,,252500.0
+2,"[""MongoDB"", ""Redis""]",32,11,,300000.0
+2,"[""Apache Tomcat"", ""PostgreSQL""]",31,11,,150000.0
+2,"[""Kafka"", ""XML""]",31,15,,215000.0
+2,"[""PostgreSQL"", ""Spring Data""]",31,11,,200000.0
+2,"[""Apache Maven"", ""Spring""]",30,11,,217500.0
+2,"[""Hibernate ORM"", ""Redis""]",30,15,,280000.0
+2,"[""JDBC"", ""Spring Framework""]",30,15,,252300.0
+2,"[""JSON"", ""REST""]",30,10,,160000.0
+2,"[""Java"", ""TypeScript""]",30,16,,180000.0
+2,"[""Kafka"", ""Scrum""]",30,11,,275000.0
+2,"[""SQL"", ""Scrum""]",30,13,,190000.0
+2,"[""Apache Maven"", ""ООП""]",29,11,,200000.0
+2,"[""Apache Tomcat"", ""SQL""]",29,10,,234030.0
+2,"[""Elasticsearch"", ""Spring Framework""]",29,10,,250000.0
+2,"[""JSON"", ""XML""]",29,10,,200000.0
+2,"[""JUnit"", ""Maven""]",29,10,,213150.0
+2,"[""Git"", ""Intellij IDEA""]",28,11,,140000.0
+2,"[""Gradle"", ""Spring""]",28,12,,293550.0
+2,"[""JSON API"", ""Spring Framework""]",28,13,,250000.0
+2,"[""JUnit"", ""Spring""]",28,12,,145000.0
+2,"[""Java"", ""Postgres""]",28,12,,220000.0
+2,"[""Kafka"", ""MySQL""]",28,14,,287500.0
+2,"[""Linux"", ""Redis""]",28,11,,300000.0
+2,"[""SOAP"", ""XML""]",28,10,,200000.0
+2,"[""Spring Data"", ""Spring Framework""]",28,10,,185000.0
+2,"[""HTTP"", ""SQL""]",27,12,,140000.0
+2,"[""Hibernate"", ""SOAP""]",27,11,,200000.0
+2,"[""NoSQL"", ""RabbitMQ""]",27,13,,300000.0
+2,"[""SQL"", ""Unit Testing""]",27,16,,200000.0
+2,"[""Apache Kafka"", ""JUnit""]",26,12,,195000.0
+2,"[""Apache Kafka"", ""Kafka""]",26,14,,285000.0
+2,"[""Backend"", ""Git""]",26,10,,270000.0
+2,"[""Docker"", ""Английский язык""]",26,14,,152250.0
+2,"[""Git"", ""JDBC""]",26,13,,280000.0
+2,"[""Git"", ""Python""]",26,12,,77500.0
+2,"[""Hibernate"", ""Microservices""]",26,15,,300000.0
+2,"[""Kotlin"", ""Английский язык""]",26,12,,151125.0
+2,"[""Linux"", ""MongoDB""]",26,11,,110000.0
+2,"[""Python"", ""SQL""]",26,11,,141375.0
+2,"[""Docker"", ""NoSQL""]",25,15,,250000.0
+2,"[""HTML"", ""PostgreSQL""]",25,14,,150000.0
+2,"[""JDBC"", ""SQL""]",25,11,,300000.0
+2,"[""Backend"", ""Spring Framework""]",24,10,,270000.0
+2,"[""Git"", ""React""]",24,10,,230000.0
+2,"[""JUnit"", ""RabbitMQ""]",24,11,,250000.0
+2,"[""Kotlin"", ""Maven""]",24,12,,220000.0
+2,"[""Kotlin"", ""NoSQL""]",24,14,,300000.0
+2,"[""MySQL"", ""Spring""]",24,11,,300000.0
+2,"[""Apache Kafka"", ""Spring""]",23,12,,252500.0
+2,"[""C#"", ""Java""]",23,10,,132687.5
+2,"[""Docker"", ""Scrum""]",23,10,,200000.0
+2,"[""Git"", ""Spring Data""]",23,14,,167500.0
+2,"[""HTML"", ""Spring Framework""]",23,10,,140000.0
+2,"[""Hibernate"", ""Hibernate ORM""]",23,10,,180000.0
+2,"[""Kafka"", ""Swagger""]",23,11,,215000.0
+2,"[""Linux"", ""MySQL""]",23,13,,140000.0
+2,"[""Android"", ""Kotlin""]",22,10,,150000.0
+2,"[""Apache Kafka"", ""Elasticsearch""]",22,10,,245000.0
+2,"[""Atlassian Jira"", ""RabbitMQ""]",22,10,,230000.0
+2,"[""Git"", ""JSON API""]",22,12,,290000.0
+2,"[""Grafana"", ""Spring Boot""]",22,12,,280000.0
+2,"[""Hibernate"", ""Linux""]",22,12,,217500.0
+2,"[""Elasticsearch"", ""Kotlin""]",21,13,,290000.0
+2,"[""Hibernate"", ""Mockito""]",21,12,,245000.0
+2,"[""Hibernate"", ""Spring Cloud""]",21,10,,213750.0
+2,"[""Linux"", ""SOAP""]",21,11,,225000.0
+2,"[""Spring Boot"", ""Unit Testing""]",21,11,,210000.0
+2,"[""CI/CD"", ""ORACLE""]",20,10,,275000.0
+2,"[""Docker"", ""Java EE""]",20,11,,200000.0
+2,"[""JSON API"", ""PostgreSQL""]",20,13,,175000.0
+2,"[""Mockito"", ""SQL""]",20,11,,180000.0
+2,"[""SQL"", ""Spring Data""]",20,10,,145000.0
+2,"[""Elasticsearch"", ""Kafka""]",19,13,,260000.0
+2,"[""Hibernate ORM"", ""Jenkins""]",19,10,,304500.0
+2,"[""React"", ""TypeScript""]",19,12,,170000.0
+2,"[""Docker"", ""Swagger""]",18,10,,210000.0
+2,"[""Java"", ""Удаленная работа""]",18,10,,262250.0
+2,"[""Kubernetes"", ""Swagger""]",18,11,,215000.0
+2,"[""Redis"", ""SOAP""]",18,10,,210000.0
+2,"[""SOLID"", ""ООП""]",18,10,,214625.0
+2,"[""Docker"", ""XML""]",17,11,,200000.0
+2,"[""Elasticsearch"", ""SQL""]",17,12,,250000.0
+2,"[""JavaScript"", ""TypeScript""]",16,12,,185000.0
+2,"[""Maven"", ""Microservices""]",16,10,,374100.0
+2,"[""Elasticsearch"", ""RabbitMQ""]",15,11,,300000.0
+2,"[""HTML"", ""Hibernate ORM""]",15,10,,157500.0
+2,"[""MySQL"", ""NoSQL""]",15,12,,275000.0
+2,"[""JSON API"", ""Linux""]",14,10,,250000.0
+2,"[""ORACLE"", ""Postgres""]",13,10,,210000.0
+2,"[""Elasticsearch"", ""MySQL""]",11,10,,300000.0
+2,"[""JDBC"", ""REST""]",11,10,,250000.0
+2,"[""MySQL"", ""Redis""]",11,10,,190000.0
+3,"[""Java"", ""SQL"", ""ООП""]",174,28,,182700.0
+3,"[""Kafka"", ""PostgreSQL"", ""RabbitMQ""]",171,18,,287500.0
+3,"[""PostgreSQL"", ""RabbitMQ"", ""Spring Framework""]",171,23,,250000.0
+3,"[""Kafka"", ""Spring Boot"", ""Spring Framework""]",147,17,,287100.0
+3,"[""Hibernate ORM"", ""Java"", ""Kafka""]",138,27,,250000.0
+3,"[""Java"", ""Kotlin"", ""Kubernetes""]",138,16,,282500.0
+3,"[""Kafka"", ""RabbitMQ"", ""Spring Framework""]",138,19,,300000.0
+3,"[""Docker"", ""Kubernetes"", ""Spring Boot""]",134,27,,275000.0
+3,"[""Apache Kafka"", ""Java"", ""Spring Framework""]",130,28,,250000.0
+3,"[""Docker"", ""Java"", ""Spring""]",127,28,,300000.0
+3,"[""Docker"", ""Spring Boot"", ""Spring Framework""]",123,25,,287100.0
+3,"[""Docker"", ""Kafka"", ""RabbitMQ""]",117,25,,300000.0
+3,"[""Java"", ""REST"", ""Spring Boot""]",116,29,,250000.0
+3,"[""Kafka"", ""Kubernetes"", ""Spring Boot""]",114,22,,270500.0
+3,"[""Kotlin"", ""PostgreSQL"", ""Spring Framework""]",114,16,,200000.0
+3,"[""Hibernate"", ""PostgreSQL"", ""Spring Framework""]",112,26,,228750.0
+3,"[""API"", ""Java"", ""SQL""]",107,26,,150000.0
+3,"[""Java"", ""Kubernetes"", ""RabbitMQ""]",107,21,,290000.0
+3,"[""Hibernate ORM"", ""Kafka"", ""Spring Framework""]",105,14,,265000.0
+3,"[""Git"", ""Java"", ""Kubernetes""]",104,29,,235000.0
+3,"[""Git"", ""JUnit"", ""Java""]",103,27,,182700.0
+3,"[""Kafka"", ""Kotlin"", ""PostgreSQL""]",103,15,,300000.0
+3,"[""Kubernetes"", ""Spring Boot"", ""Spring Framework""]",103,15,,290000.0
+3,"[""API"", ""Java"", ""REST""]",102,14,,245000.0
+3,"[""Java"", ""Kotlin"", ""RabbitMQ""]",101,20,,300000.0
+3,"[""Git"", ""SQL"", ""ООП""]",99,25,,182700.0
+3,"[""Apache Kafka"", ""PostgreSQL"", ""Spring Framework""]",98,21,,250000.0
+3,"[""Docker"", ""Java"", ""Linux""]",97,28,,152250.0
+3,"[""Java"", ""Kubernetes"", ""SQL""]",97,27,,255000.0
+3,"[""Docker"", ""Kafka"", ""Kotlin""]",95,13,,290000.0
+3,"[""Kafka"", ""RabbitMQ"", ""Spring Boot""]",94,14,,300000.0
+3,"[""Docker"", ""Kotlin"", ""PostgreSQL""]",90,29,,275000.0
+3,"[""Git"", ""Gradle"", ""Java""]",89,15,,217500.0
+3,"[""Gradle"", ""Java"", ""Spring Framework""]",88,23,,217500.0
+3,"[""Apache Maven"", ""Git"", ""PostgreSQL""]",87,29,,210000.0
+3,"[""Git"", ""RabbitMQ"", ""Spring Framework""]",87,16,,225000.0
+3,"[""Hibernate ORM"", ""Kafka"", ""PostgreSQL""]",87,18,,237500.0
+3,"[""Kafka"", ""SQL"", ""Spring Boot""]",87,26,,260000.0
+3,"[""API"", ""Git"", ""Java""]",84,23,,150000.0
+3,"[""Apache Kafka"", ""PostgreSQL"", ""Spring Boot""]",84,25,,250000.0
+3,"[""Git"", ""Java"", ""Maven""]",84,21,,200000.0
+3,"[""Kotlin"", ""PostgreSQL"", ""Spring Boot""]",84,29,,300000.0
+3,"[""Apache Maven"", ""Java"", ""Kafka""]",83,20,,250000.0
+3,"[""Docker"", ""Kotlin"", ""Spring Framework""]",83,11,,200000.0
+3,"[""Docker"", ""RabbitMQ"", ""Spring Framework""]",83,19,,300000.0
+3,"[""Git"", ""Kafka"", ""RabbitMQ""]",83,23,,275000.0
+3,"[""Java"", ""Microservices"", ""Spring Framework""]",83,19,,300000.0
+3,"[""Docker"", ""Kubernetes"", ""RabbitMQ""]",82,19,,275000.0
+3,"[""Git"", ""Hibernate"", ""Java""]",82,26,,217500.0
+3,"[""PostgreSQL"", ""Redis"", ""Spring Framework""]",82,27,,250000.0
+3,"[""Apache Kafka"", ""Java"", ""Kubernetes""]",80,27,,290000.0
+3,"[""Git"", ""Kafka"", ""Spring Boot""]",80,18,,265000.0
+3,"[""Java"", ""SOAP"", ""SQL""]",80,20,,225000.0
+3,"[""Gradle"", ""Java"", ""PostgreSQL""]",79,19,,275000.0
+3,"[""Kotlin"", ""Kubernetes"", ""PostgreSQL""]",79,11,,290000.0
+3,"[""Linux"", ""PostgreSQL"", ""Spring Framework""]",79,23,,200000.0
+3,"[""Apache Maven"", ""Git"", ""SQL""]",78,27,,225000.0
+3,"[""Kafka"", ""Kubernetes"", ""RabbitMQ""]",78,12,,300000.0
+3,"[""RabbitMQ"", ""Spring Boot"", ""Spring Framework""]",78,19,,285000.0
+3,"[""Java"", ""MongoDB"", ""PostgreSQL""]",77,18,,217500.0
+3,"[""Kotlin"", ""SQL"", ""Spring Framework""]",77,16,,153300.0
+3,"[""Atlassian Jira"", ""Git"", ""Java""]",76,29,,190000.0
+3,"[""Java"", ""Maven"", ""Spring Framework""]",76,22,,230000.0
+3,"[""Java"", ""PostgreSQL"", ""SOAP""]",76,24,,207500.0
+3,"[""Docker"", ""Hibernate"", ""Java""]",75,28,,245000.0
+3,"[""Hibernate ORM"", ""PostgreSQL"", ""Spring Boot""]",75,26,,191350.0
+3,"[""JPA"", ""Java"", ""SQL""]",75,12,,182700.0
+3,"[""Kotlin"", ""PostgreSQL"", ""RabbitMQ""]",75,18,,300000.0
+3,"[""Kotlin"", ""PostgreSQL"", ""SQL""]",75,25,,200000.0
+3,"[""Docker"", ""SQL"", ""Spring Boot""]",74,29,,250000.0
+3,"[""Git"", ""Hibernate ORM"", ""Kafka""]",74,12,,225000.0
+3,"[""JUnit"", ""PostgreSQL"", ""Spring Framework""]",74,25,,200000.0
+3,"[""Java"", ""SOAP"", ""Spring Framework""]",74,17,,300000.0
+3,"[""Docker"", ""Hibernate ORM"", ""Spring Framework""]",73,18,,275000.0
+3,"[""Hibernate ORM"", ""Spring Boot"", ""Spring Framework""]",73,21,,215000.0
+3,"[""Java"", ""Java SE"", ""Spring Framework""]",73,21,,280000.0
+3,"[""Java"", ""Kubernetes"", ""Spring""]",73,15,,350000.0
+3,"[""Java"", ""Maven"", ""PostgreSQL""]",73,20,,245000.0
+3,"[""Apache Kafka"", ""Docker"", ""Java""]",72,20,,275000.0
+3,"[""Apache Maven"", ""Hibernate ORM"", ""Spring Framework""]",72,22,,289750.0
+3,"[""Git"", ""Hibernate"", ""Spring Framework""]",72,22,,217500.0
+3,"[""Java"", ""QA"", ""SQL""]",72,15,,145000.0
+3,"[""Java"", ""Scrum"", ""Spring Framework""]",72,12,,200000.0
+3,"[""PostgreSQL"", ""Spring"", ""Spring Boot""]",72,26,,250000.0
+3,"[""Docker"", ""Kafka"", ""Spring""]",71,25,,300000.0
+3,"[""Docker"", ""Kubernetes"", ""SQL""]",71,24,,218750.0
+3,"[""Java"", ""Microservices"", ""PostgreSQL""]",71,18,,317500.0
+3,"[""Java"", ""Spring"", ""Spring Framework""]",71,15,,348000.0
+3,"[""Kafka"", ""Kotlin"", ""Spring Boot""]",71,18,,300000.0
+3,"[""Kubernetes"", ""PostgreSQL"", ""RabbitMQ""]",71,10,,295000.0
+3,"[""Docker"", ""Git"", ""RabbitMQ""]",70,28,,300000.0
+3,"[""Git"", ""Kafka"", ""Kubernetes""]",70,20,,245000.0
+3,"[""Kafka"", ""PostgreSQL"", ""Spring""]",70,23,,300000.0
+3,"[""API"", ""Java"", ""QA""]",69,10,,135000.0
+3,"[""Apache Maven"", ""SQL"", ""Spring Framework""]",69,26,,250000.0
+3,"[""Docker"", ""Git"", ""Kubernetes""]",69,20,,220000.0
+3,"[""Docker"", ""Gradle"", ""Java""]",69,19,,275000.0
+3,"[""Docker"", ""Java"", ""Microservices""]",69,21,,287100.0
+3,"[""Docker"", ""PostgreSQL"", ""Spring""]",69,20,,300000.0
+3,"[""Java"", ""Kafka"", ""Redis""]",69,12,,235000.0
+3,"[""Java"", ""Kubernetes"", ""REST""]",69,28,,265500.0
+3,"[""Java"", ""ORACLE"", ""SQL""]",69,16,,225000.0
+3,"[""Java"", ""ORACLE"", ""Spring Boot""]",69,16,,254475.0
+3,"[""Kubernetes"", ""SQL"", ""Spring Framework""]",69,22,,255000.0
+3,"[""Java"", ""MongoDB"", ""Spring Framework""]",68,21,,250000.0
+3,"[""Kafka"", ""REST"", ""SQL""]",68,27,,250000.0
+3,"[""REST"", ""SOAP"", ""Spring Framework""]",68,18,,257500.0
+3,"[""Git"", ""JPA"", ""Java""]",67,12,,181350.0
+3,"[""Git"", ""Kubernetes"", ""Spring Framework""]",67,22,,216250.0
+3,"[""Hibernate"", ""Spring Boot"", ""Spring Framework""]",67,21,,275000.0
+3,"[""REST"", ""SOAP"", ""SQL""]",67,23,,220000.0
+3,"[""Gradle"", ""PostgreSQL"", ""Spring Framework""]",66,18,,281050.0
+3,"[""Hibernate"", ""Java"", ""Kafka""]",66,22,,290000.0
+3,"[""Hibernate"", ""SQL"", ""Spring Framework""]",66,26,,228750.0
+3,"[""Java"", ""Microservices"", ""Spring Boot""]",66,21,,300000.0
+3,"[""PostgreSQL"", ""REST"", ""Spring Boot""]",66,19,,250000.0
+3,"[""Docker"", ""Hibernate ORM"", ""Kafka""]",65,14,,225000.0
+3,"[""Docker"", ""Kotlin"", ""Spring Boot""]",65,23,,300000.0
+3,"[""Git"", ""JUnit"", ""Spring Framework""]",65,21,,174000.0
+3,"[""Apache Kafka"", ""Git"", ""Java""]",64,17,,235000.0
+3,"[""Apache Maven"", ""JUnit"", ""Java""]",64,17,,200000.0
+3,"[""Java"", ""RabbitMQ"", ""Spring""]",64,15,,300000.0
+3,"[""Kafka"", ""Kotlin"", ""RabbitMQ""]",64,11,,300000.0
+3,"[""Maven"", ""PostgreSQL"", ""Spring Framework""]",64,20,,245000.0
+3,"[""Docker"", ""Kotlin"", ""RabbitMQ""]",63,18,,300000.0
+3,"[""Gradle"", ""Java"", ""SQL""]",63,20,,223750.0
+3,"[""Hibernate ORM"", ""PostgreSQL"", ""REST""]",63,29,,225000.0
+3,"[""JUnit"", ""Java"", ""Spring Boot""]",63,20,,182700.0
+3,"[""Java"", ""Jenkins"", ""Kafka""]",63,13,,300000.0
+3,"[""REST"", ""Spring Boot"", ""Spring Framework""]",63,19,,250000.0
+3,"[""Docker"", ""JUnit"", ""Java""]",62,16,,244625.0
+3,"[""Git"", ""Kubernetes"", ""PostgreSQL""]",62,20,,227500.0
+3,"[""Java"", ""REST"", ""RabbitMQ""]",62,11,,290000.0
+3,"[""Atlassian Jira"", ""Java"", ""Spring Framework""]",61,18,,212500.0
+3,"[""Git"", ""RabbitMQ"", ""SQL""]",61,22,,246800.0
+3,"[""Java"", ""Kafka"", ""Microservices""]",61,18,,290000.0
+3,"[""Java"", ""MongoDB"", ""Spring Boot""]",61,12,,235000.0
+3,"[""Kafka"", ""RabbitMQ"", ""SQL""]",61,24,,282500.0
+3,"[""PostgreSQL"", ""REST"", ""SOAP""]",61,21,,220000.0
+3,"[""PostgreSQL"", ""RabbitMQ"", ""SQL""]",61,26,,250000.0
+3,"[""Apache Maven"", ""Hibernate ORM"", ""PostgreSQL""]",60,29,,180000.0
+3,"[""Apache Maven"", ""Kafka"", ""Spring Framework""]",60,12,,300000.0
+3,"[""Git"", ""Hibernate"", ""PostgreSQL""]",60,17,,217500.0
+3,"[""Git"", ""JUnit"", ""SQL""]",60,19,,182700.0
+3,"[""Java"", ""JavaScript"", ""SQL""]",60,14,,165150.0
+3,"[""Java"", ""Maven"", ""Spring Boot""]",60,22,,243975.0
+3,"[""Java"", ""REST"", ""Spring""]",60,20,,300000.0
+3,"[""Java"", ""REST"", ""ООП""]",60,16,,212500.0
+3,"[""Java"", ""REST API"", ""SQL""]",60,17,,200000.0
+3,"[""Apache Maven"", ""Git"", ""Hibernate ORM""]",59,27,,210000.0
+3,"[""Git"", ""Gradle"", ""Spring Framework""]",59,11,,217500.0
+3,"[""Git"", ""SQL"", ""Spring""]",59,23,,250000.0
+3,"[""JUnit"", ""SQL"", ""Spring Framework""]",59,18,,250000.0
+3,"[""Microservices"", ""PostgreSQL"", ""Spring Framework""]",59,13,,300000.0
+3,"[""Docker"", ""Hibernate"", ""PostgreSQL""]",58,20,,204400.0
+3,"[""Docker"", ""Kafka"", ""REST""]",58,29,,250000.0
+3,"[""Java"", ""Linux"", ""REST""]",58,25,,200000.0
+3,"[""Java"", ""Redis"", ""Spring Boot""]",58,15,,220000.0
+3,"[""Java"", ""Spring Framework"", ""Английский язык""]",58,12,,250000.0
+3,"[""Kafka"", ""Kubernetes"", ""SQL""]",58,18,,272500.0
+3,"[""Kubernetes"", ""RabbitMQ"", ""Spring Boot""]",58,12,,277500.0
+3,"[""Apache Kafka"", ""Java"", ""RabbitMQ""]",57,21,,280000.0
+3,"[""Apache Kafka"", ""Java"", ""SQL""]",57,17,,250000.0
+3,"[""Apache Kafka"", ""Kubernetes"", ""PostgreSQL""]",57,17,,290000.0
+3,"[""Apache Maven"", ""Java"", ""REST""]",57,26,,225000.0
+3,"[""Apache Maven"", ""PostgreSQL"", ""Spring Boot""]",57,18,,232500.0
+3,"[""Atlassian Jira"", ""Java"", ""PostgreSQL""]",57,20,,197500.0
+3,"[""Docker"", ""Gradle"", ""PostgreSQL""]",57,13,,300000.0
+3,"[""Docker"", ""Hibernate"", ""Spring Framework""]",57,23,,250000.0
+3,"[""Docker"", ""Microservices"", ""Spring Framework""]",57,16,,300000.0
+3,"[""Git"", ""Java"", ""REST API""]",57,17,,185000.0
+3,"[""Git"", ""Java"", ""Redis""]",57,25,,250000.0
+3,"[""Gradle"", ""Java"", ""Spring Boot""]",57,17,,250000.0
+3,"[""JPA"", ""Java"", ""Spring Framework""]",57,14,,181350.0
+3,"[""JUnit"", ""Java"", ""Kafka""]",57,10,,233750.0
+3,"[""SQL"", ""Spring Framework"", ""ООП""]",57,18,,182700.0
+3,"[""Apache Kafka"", ""Spring Boot"", ""Spring Framework""]",56,16,,250000.0
+3,"[""Java"", ""Kotlin"", ""Spring""]",56,14,,291375.0
+3,"[""Java"", ""PostgreSQL"", ""REST API""]",56,13,,150000.0
+3,"[""Docker"", ""Linux"", ""PostgreSQL""]",55,19,,152250.0
+3,"[""Git"", ""Kotlin"", ""PostgreSQL""]",55,28,,250000.0
+3,"[""Git"", ""RabbitMQ"", ""Spring Boot""]",55,25,,300000.0
+3,"[""Hibernate"", ""Kafka"", ""PostgreSQL""]",55,15,,250000.0
+3,"[""Kafka"", ""Kubernetes"", ""Spring""]",55,13,,400000.0
+3,"[""RabbitMQ"", ""SQL"", ""Spring Framework""]",55,21,,250000.0
+3,"[""Apache Kafka"", ""Kubernetes"", ""Spring Boot""]",54,20,,285000.0
+3,"[""Apache Maven"", ""Spring Boot"", ""Spring Framework""]",54,17,,280000.0
+3,"[""Docker"", ""Hibernate ORM"", ""PostgreSQL""]",54,21,,250000.0
+3,"[""Git"", ""Java"", ""SOAP""]",54,19,,225000.0
+3,"[""Hibernate"", ""Java"", ""Spring""]",54,21,,250000.0
+3,"[""Java"", ""Jenkins"", ""SQL""]",54,14,,272500.0
+3,"[""Kafka"", ""REST"", ""Spring Boot""]",54,14,,271050.0
+3,"[""Kubernetes"", ""RabbitMQ"", ""Spring Framework""]",54,13,,300000.0
+3,"[""Microservices"", ""PostgreSQL"", ""Spring Boot""]",54,14,,350000.0
+3,"[""Docker"", ""Java"", ""ООП""]",53,10,,175000.0
+3,"[""Docker"", ""Microservices"", ""Spring Boot""]",53,15,,287100.0
+3,"[""Docker"", ""SQL"", ""Spring""]",53,23,,300000.0
+3,"[""Git"", ""Maven"", ""PostgreSQL""]",53,13,,205000.0
+3,"[""Git"", ""Maven"", ""Spring Framework""]",53,14,,211250.0
+3,"[""Git"", ""REST"", ""SOAP""]",53,23,,215000.0
+3,"[""Java"", ""OpenShift"", ""Spring Framework""]",53,10,,215000.0
+3,"[""Microservices"", ""Spring Boot"", ""Spring Framework""]",53,13,,300000.0
+3,"[""Apache Kafka"", ""Git"", ""Spring Framework""]",52,12,,230000.0
+3,"[""Apache Maven"", ""Docker"", ""PostgreSQL""]",52,19,,252300.0
+3,"[""CI/CD"", ""Java"", ""Spring Framework""]",52,10,,250000.0
+3,"[""Docker"", ""Git"", ""Kotlin""]",52,27,,250000.0
+3,"[""Docker"", ""Kafka"", ""Microservices""]",52,14,,293550.0
+3,"[""Docker"", ""Microservices"", ""PostgreSQL""]",52,14,,293550.0
+3,"[""Docker"", ""RabbitMQ"", ""SQL""]",52,23,,275000.0
+3,"[""Git"", ""Gradle"", ""PostgreSQL""]",52,11,,217500.0
+3,"[""Git"", ""JUnit"", ""PostgreSQL""]",52,16,,178350.0
+3,"[""JPA"", ""Java"", ""PostgreSQL""]",52,15,,180000.0
+3,"[""Java"", ""Kafka"", ""OpenShift""]",52,10,,215000.0
+3,"[""Java"", ""Kafka"", ""SOAP""]",52,16,,225000.0
+3,"[""Java"", ""Maven"", ""SQL""]",52,16,,218750.0
+3,"[""Java"", ""SQL"", ""XML""]",52,14,,212500.0
+3,"[""Kafka"", ""RabbitMQ"", ""Spring""]",52,13,,300000.0
+3,"[""Kotlin"", ""RabbitMQ"", ""Spring Boot""]",52,18,,300000.0
+3,"[""Linux"", ""PostgreSQL"", ""SQL""]",52,28,,190000.0
+3,"[""Atlassian Jira"", ""Java"", ""SQL""]",51,17,,175000.0
+3,"[""Docker"", ""Hibernate"", ""Spring Boot""]",51,18,,255500.0
+3,"[""Git"", ""Maven"", ""SQL""]",51,18,,200000.0
+3,"[""Git"", ""PostgreSQL"", ""Redis""]",51,20,,246800.0
+3,"[""Java"", ""Jenkins"", ""PostgreSQL""]",51,13,,270000.0
+3,"[""Java"", ""Kafka"", ""ООП""]",51,10,,202500.0
+3,"[""Java"", ""Linux"", ""Spring Boot""]",51,19,,185000.0
+3,"[""Kafka"", ""PostgreSQL"", ""Redis""]",51,10,,220000.0
+3,"[""Kotlin"", ""Spring Boot"", ""Spring Framework""]",51,10,,195000.0
+3,"[""SQL"", ""Spring"", ""Spring Boot""]",51,14,,284850.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Java""]",50,21,,200000.0
+3,"[""Apache Kafka"", ""Docker"", ""PostgreSQL""]",50,10,,230550.0
+3,"[""Apache Maven"", ""Java"", ""Linux""]",50,15,,187050.0
+3,"[""Gradle"", ""Java"", ""Kafka""]",50,13,,300000.0
+3,"[""Hibernate ORM"", ""JUnit"", ""Java""]",50,15,,180000.0
+3,"[""Hibernate ORM"", ""SQL"", ""Spring Boot""]",50,27,,210000.0
+3,"[""RabbitMQ"", ""SQL"", ""Spring Boot""]",50,17,,285000.0
+3,"[""Apache Kafka"", ""Git"", ""PostgreSQL""]",49,14,,232500.0
+3,"[""Apache Maven"", ""Kafka"", ""PostgreSQL""]",49,12,,250000.0
+3,"[""Docker"", ""Gradle"", ""Spring Framework""]",49,18,,281050.0
+3,"[""Elasticsearch"", ""Java"", ""PostgreSQL""]",49,25,,290000.0
+3,"[""Hibernate ORM"", ""Kafka"", ""SQL""]",49,19,,255000.0
+3,"[""Java"", ""Kafka"", ""Linux""]",49,15,,200000.0
+3,"[""Java"", ""Kubernetes"", ""Microservices""]",49,17,,300000.0
+3,"[""Java"", ""SQL"", ""Английский язык""]",49,19,,160000.0
+3,"[""Kafka"", ""Microservices"", ""Spring Framework""]",49,13,,300000.0
+3,"[""Kafka"", ""SQL"", ""Spring""]",49,22,,300000.0
+3,"[""ORACLE"", ""PostgreSQL"", ""SQL""]",49,15,,250000.0
+3,"[""Apache Kafka"", ""Docker"", ""Kubernetes""]",48,16,,285000.0
+3,"[""Apache Kafka"", ""Docker"", ""Spring Boot""]",48,13,,270000.0
+3,"[""Docker"", ""Git"", ""Spring""]",48,14,,275000.0
+3,"[""Docker"", ""Kubernetes"", ""REST""]",48,20,,272500.0
+3,"[""Git"", ""Java"", ""Java SE""]",48,17,,280000.0
+3,"[""Git"", ""Kotlin"", ""SQL""]",48,25,,175000.0
+3,"[""Git"", ""Redis"", ""Spring Framework""]",48,23,,243600.0
+3,"[""Hibernate"", ""PostgreSQL"", ""SQL""]",48,20,,190000.0
+3,"[""JSON API"", ""Java"", ""SQL""]",48,14,,265000.0
+3,"[""Java"", ""Java SE"", ""SQL""]",48,11,,160000.0
+3,"[""Kafka"", ""Kubernetes"", ""REST""]",48,23,,275000.0
+3,"[""PostgreSQL"", ""SQL"", ""Spring""]",48,17,,300000.0
+3,"[""Docker"", ""Git"", ""Hibernate""]",47,17,,200000.0
+3,"[""Docker"", ""Hibernate ORM"", ""Spring Boot""]",47,17,,250000.0
+3,"[""Docker"", ""Java"", ""Redis""]",47,14,,210000.0
+3,"[""Git"", ""JPA"", ""SQL""]",47,13,,182700.0
+3,"[""Git"", ""Java SE"", ""Spring Framework""]",47,15,,300000.0
+3,"[""JUnit"", ""PostgreSQL"", ""SQL""]",47,20,,191350.0
+3,"[""Java"", ""PostgreSQL"", ""Scrum""]",47,17,,200000.0
+3,"[""Java"", ""REST API"", ""Spring Boot""]",47,11,,185000.0
+3,"[""Kafka"", ""Kotlin"", ""Spring""]",47,13,,300000.0
+3,"[""Kafka"", ""Microservices"", ""Spring Boot""]",47,13,,300000.0
+3,"[""Kotlin"", ""SQL"", ""Spring Boot""]",47,21,,250000.0
+3,"[""Kubernetes"", ""PostgreSQL"", ""SQL""]",47,18,,237500.0
+3,"[""Kubernetes"", ""PostgreSQL"", ""Spring""]",47,10,,293550.0
+3,"[""CI/CD"", ""Java"", ""PostgreSQL""]",46,12,,280000.0
+3,"[""Docker"", ""Git"", ""Hibernate ORM""]",46,16,,237500.0
+3,"[""Docker"", ""Git"", ""Linux""]",46,19,,152250.0
+3,"[""Git"", ""Java"", ""Английский язык""]",46,13,,152250.0
+3,"[""Hibernate ORM"", ""Kafka"", ""Spring Boot""]",46,11,,250000.0
+3,"[""Java"", ""JavaScript"", ""PostgreSQL""]",46,12,,167650.0
+3,"[""Java"", ""Kotlin"", ""Linux""]",46,14,,163625.0
+3,"[""API"", ""Java"", ""PostgreSQL""]",45,13,,152250.0
+3,"[""Apache Kafka"", ""Docker"", ""Spring Framework""]",45,14,,290000.0
+3,"[""Apache Maven"", ""Git"", ""Kafka""]",45,14,,250000.0
+3,"[""Atlassian Jira"", ""Git"", ""PostgreSQL""]",45,20,,197500.0
+3,"[""Docker"", ""Java"", ""MySQL""]",45,28,,262500.0
+3,"[""Docker"", ""Kubernetes"", ""Spring""]",45,12,,400000.0
+3,"[""Git"", ""Kubernetes"", ""Spring Boot""]",45,10,,237500.0
+3,"[""Gradle"", ""JUnit"", ""Java""]",45,10,,244625.0
+3,"[""Hibernate"", ""Java"", ""REST""]",45,18,,295000.0
+3,"[""JPA"", ""PostgreSQL"", ""Spring Framework""]",45,14,,181350.0
+3,"[""JUnit"", ""Spring Boot"", ""Spring Framework""]",45,11,,182700.0
+3,"[""Java"", ""Java EE"", ""SQL""]",45,10,,200000.0
+3,"[""PostgreSQL"", ""Redis"", ""Spring Boot""]",45,13,,250000.0
+3,"[""SOAP"", ""SQL"", ""Spring Framework""]",45,14,,300000.0
+3,"[""Apache Maven"", ""Docker"", ""Spring Framework""]",44,19,,300000.0
+3,"[""Apache Maven"", ""Hibernate ORM"", ""SQL""]",44,25,,200000.0
+3,"[""Atlassian Jira"", ""Git"", ""SQL""]",44,18,,163625.0
+3,"[""Docker"", ""JUnit"", ""Spring Framework""]",44,14,,250000.0
+3,"[""Docker"", ""Java"", ""MongoDB""]",44,14,,187000.0
+3,"[""Git"", ""PostgreSQL"", ""Spring""]",44,20,,250000.0
+3,"[""Git"", ""REST"", ""Spring Boot""]",44,10,,212500.0
+3,"[""HTML"", ""Java"", ""SQL""]",44,20,,150000.0
+3,"[""Hibernate"", ""REST"", ""Spring Framework""]",44,20,,285000.0
+3,"[""Java"", ""Kotlin"", ""ORACLE""]",44,19,,230000.0
+3,"[""Kafka"", ""REST"", ""SOAP""]",44,16,,225000.0
+3,"[""Kubernetes"", ""Microservices"", ""Spring Framework""]",44,12,,300000.0
+3,"[""Kubernetes"", ""REST"", ""Spring Framework""]",44,21,,290000.0
+3,"[""REST"", ""SQL"", ""Spring Boot""]",44,14,,250000.0
+3,"[""API"", ""Docker"", ""Java""]",43,10,,177500.0
+3,"[""Docker"", ""Linux"", ""SQL""]",43,17,,152250.0
+3,"[""Git"", ""Hibernate"", ""SQL""]",43,18,,208750.0
+3,"[""Hibernate"", ""SQL"", ""Spring Boot""]",43,17,,175000.0
+3,"[""Hibernate ORM"", ""JUnit"", ""Spring Framework""]",43,12,,166350.0
+3,"[""Hibernate ORM"", ""Java"", ""Linux""]",43,15,,225000.0
+3,"[""Java"", ""SQL"", ""Базы данных""]",43,12,,80040.0
+3,"[""Kubernetes"", ""Microservices"", ""Spring Boot""]",43,13,,400000.0
+3,"[""Linux"", ""SQL"", ""Spring Framework""]",43,19,,217500.0
+3,"[""PostgreSQL"", ""RabbitMQ"", ""Spring""]",43,11,,300000.0
+3,"[""PostgreSQL"", ""Spring"", ""Spring Framework""]",43,11,,300000.0
+3,"[""Atlassian Jira"", ""Git"", ""Spring Framework""]",42,18,,212500.0
+3,"[""Docker"", ""JUnit"", ""PostgreSQL""]",42,11,,250000.0
+3,"[""Git"", ""JPA"", ""Spring Framework""]",42,15,,182700.0
+3,"[""Git"", ""Java"", ""MongoDB""]",42,14,,195750.0
+3,"[""Git"", ""Kafka"", ""REST""]",42,14,,225000.0
+3,"[""Java"", ""PostgreSQL"", ""Английский язык""]",42,17,,185000.0
+3,"[""Kafka"", ""Kotlin"", ""SQL""]",42,18,,300000.0
+3,"[""Kubernetes"", ""PostgreSQL"", ""REST""]",42,19,,261000.0
+3,"[""PostgreSQL"", ""SQL"", ""ООП""]",42,19,,200000.0
+3,"[""CSS"", ""Java"", ""SQL""]",41,11,,90000.0
+3,"[""Docker"", ""Hibernate"", ""Kubernetes""]",41,20,,290000.0
+3,"[""Docker"", ""Java"", ""Jenkins""]",41,10,,200000.0
+3,"[""Docker"", ""Kotlin"", ""SQL""]",41,23,,200000.0
+3,"[""Docker"", ""Kubernetes"", ""Microservices""]",41,12,,300000.0
+3,"[""Git"", ""Kubernetes"", ""SQL""]",41,16,,208750.0
+3,"[""Git"", ""REST API"", ""SQL""]",41,14,,162000.0
+3,"[""Git"", ""SOAP"", ""SQL""]",41,15,,200000.0
+3,"[""Hibernate"", ""JUnit"", ""Java""]",41,20,,180000.0
+3,"[""Hibernate"", ""Java"", ""Kubernetes""]",41,20,,295000.0
+3,"[""Java"", ""Linux"", ""ООП""]",41,17,,200000.0
+3,"[""Java"", ""Maven"", ""REST""]",41,10,,300000.0
+3,"[""Java"", ""MongoDB"", ""SQL""]",41,11,,250000.0
+3,"[""Java"", ""PostgreSQL"", ""React""]",41,12,,170000.0
+3,"[""Kubernetes"", ""Microservices"", ""PostgreSQL""]",41,10,,400000.0
+3,"[""REST"", ""Spring Framework"", ""ООП""]",41,10,,213100.0
+3,"[""API"", ""Java"", ""Linux""]",40,10,,152250.0
+3,"[""Atlassian Jira"", ""PostgreSQL"", ""Spring Framework""]",40,13,,205000.0
+3,"[""Docker"", ""Hibernate"", ""Kafka""]",40,17,,300000.0
+3,"[""Docker"", ""RabbitMQ"", ""Spring""]",40,13,,300000.0
+3,"[""Git"", ""Gradle"", ""SQL""]",40,10,,217500.0
+3,"[""Git"", ""Kotlin"", ""Spring Boot""]",40,20,,300000.0
+3,"[""Git"", ""REST"", ""ООП""]",40,15,,200000.0
+3,"[""Gradle"", ""Hibernate"", ""Java""]",40,18,,250000.0
+3,"[""Hibernate"", ""PostgreSQL"", ""Spring""]",40,17,,180000.0
+3,"[""Java"", ""Microservices"", ""SQL""]",40,14,,250000.0
+3,"[""Java"", ""REST"", ""XML""]",40,17,,190000.0
+3,"[""Java"", ""REST API"", ""Spring Framework""]",40,10,,160000.0
+3,"[""Kafka"", ""Spring"", ""Spring Boot""]",40,22,,293550.0
+3,"[""API"", ""Git"", ""SQL""]",39,15,,130000.0
+3,"[""Apache Kafka"", ""Java"", ""Kotlin""]",39,11,,290000.0
+3,"[""Docker"", ""Git"", ""JUnit""]",39,10,,250000.0
+3,"[""Docker"", ""Hibernate ORM"", ""REST""]",39,17,,225000.0
+3,"[""Docker"", ""Linux"", ""Spring Framework""]",39,10,,192437.5
+3,"[""Elasticsearch"", ""Java"", ""Spring Boot""]",39,24,,260000.0
+3,"[""Git"", ""Hibernate"", ""Spring Boot""]",39,14,,245000.0
+3,"[""Git"", ""SOAP"", ""Spring Framework""]",39,12,,207500.0
+3,"[""Gradle"", ""PostgreSQL"", ""Spring Boot""]",39,10,,293550.0
+3,"[""Hibernate"", ""Java"", ""Maven""]",39,18,,250000.0
+3,"[""Hibernate"", ""Kafka"", ""Spring Framework""]",39,17,,300000.0
+3,"[""Java"", ""Jenkins"", ""Spring Boot""]",39,13,,250000.0
+3,"[""Java"", ""MySQL"", ""SQL""]",39,20,,262500.0
+3,"[""Java"", ""PostgreSQL"", ""XML""]",39,16,,195000.0
+3,"[""Java"", ""Spring Framework"", ""XML""]",39,11,,190000.0
+3,"[""Kafka"", ""Kubernetes"", ""Microservices""]",39,12,,300000.0
+3,"[""Maven"", ""SQL"", ""Spring Framework""]",39,16,,218750.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""PostgreSQL""]",38,12,,185000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Spring Framework""]",38,14,,266150.0
+3,"[""Apache Maven"", ""Git"", ""REST""]",38,20,,217500.0
+3,"[""Apache Maven"", ""Hibernate"", ""Java""]",38,20,,233750.0
+3,"[""Apache Maven"", ""Java"", ""RabbitMQ""]",38,17,,300000.0
+3,"[""Docker"", ""Java"", ""Maven""]",38,14,,262500.0
+3,"[""Docker"", ""REST"", ""Spring Boot""]",38,14,,252500.0
+3,"[""Git"", ""Kafka"", ""Kotlin""]",38,15,,300000.0
+3,"[""Gradle"", ""Java"", ""Kotlin""]",38,16,,150000.0
+3,"[""JUnit"", ""Java"", ""REST""]",38,10,,250000.0
+3,"[""Java"", ""MySQL"", ""Spring Boot""]",38,27,,250000.0
+3,"[""Java"", ""Spring Framework"", ""Swagger""]",38,19,,215000.0
+3,"[""PostgreSQL"", ""SOAP"", ""Spring Framework""]",38,12,,257500.0
+3,"[""Apache Maven"", ""Docker"", ""Git""]",37,15,,225000.0
+3,"[""Atlassian Jira"", ""Java"", ""Kafka""]",37,10,,217500.0
+3,"[""Docker"", ""Hibernate ORM"", ""SQL""]",37,18,,250000.0
+3,"[""Docker"", ""PostgreSQL"", ""Redis""]",37,12,,245000.0
+3,"[""Docker"", ""Spring"", ""Spring Boot""]",37,17,,300000.0
+3,"[""Git"", ""MongoDB"", ""PostgreSQL""]",37,12,,162000.0
+3,"[""Gradle"", ""Java"", ""Maven""]",37,10,,325000.0
+3,"[""Hibernate ORM"", ""JPA"", ""Java""]",37,13,,180000.0
+3,"[""Java"", ""Kafka"", ""Maven""]",37,12,,300000.0
+3,"[""Java"", ""React"", ""SQL""]",37,11,,150000.0
+3,"[""Java"", ""Spring Boot"", ""Spring Data""]",37,11,,185000.0
+3,"[""Apache Kafka"", ""Kubernetes"", ""Spring Framework""]",36,12,,300000.0
+3,"[""Apache Kafka"", ""RabbitMQ"", ""Spring Boot""]",36,15,,280000.0
+3,"[""Apache Kafka"", ""RabbitMQ"", ""Spring Framework""]",36,14,,285000.0
+3,"[""Docker"", ""Elasticsearch"", ""Java""]",36,23,,261000.0
+3,"[""Docker"", ""JUnit"", ""SQL""]",36,13,,250000.0
+3,"[""Git"", ""SQL"", ""XML""]",36,13,,200000.0
+3,"[""Gradle"", ""Kafka"", ""PostgreSQL""]",36,12,,300000.0
+3,"[""Hibernate"", ""Kafka"", ""Spring Boot""]",36,15,,280000.0
+3,"[""Hibernate"", ""Spring"", ""Spring Boot""]",36,17,,180000.0
+3,"[""JUnit"", ""PostgreSQL"", ""Spring Boot""]",36,17,,150000.0
+3,"[""Java"", ""Java Core"", ""SQL""]",36,13,,225000.0
+3,"[""Java"", ""Java SE"", ""REST""]",36,12,,277500.0
+3,"[""Java"", ""MS SQL"", ""PostgreSQL""]",36,11,,250000.0
+3,"[""Java"", ""React"", ""Spring Framework""]",36,12,,200000.0
+3,"[""Kafka"", ""Maven"", ""PostgreSQL""]",36,12,,300000.0
+3,"[""API"", ""QA"", ""SQL""]",35,11,,135000.0
+3,"[""Apache Kafka"", ""Hibernate"", ""Java""]",35,15,,290000.0
+3,"[""Apache Maven"", ""Docker"", ""Spring Boot""]",35,15,,300000.0
+3,"[""Apache Maven"", ""RabbitMQ"", ""Spring Framework""]",35,14,,390000.0
+3,"[""Docker"", ""MySQL"", ""PostgreSQL""]",35,22,,300000.0
+3,"[""Elasticsearch"", ""PostgreSQL"", ""Spring Boot""]",35,20,,265500.0
+3,"[""Git"", ""Linux"", ""REST""]",35,19,,200000.0
+3,"[""Gradle"", ""Kafka"", ""Spring Framework""]",35,12,,300000.0
+3,"[""Hibernate"", ""PostgreSQL"", ""REST""]",35,15,,250000.0
+3,"[""JUnit"", ""Java"", ""Mockito""]",35,13,,180000.0
+3,"[""Java"", ""PostgreSQL"", ""Swagger""]",35,14,,200000.0
+3,"[""Apache Maven"", ""JUnit"", ""PostgreSQL""]",34,11,,180000.0
+3,"[""Apache Maven"", ""JUnit"", ""SQL""]",34,12,,215000.0
+3,"[""Apache Maven"", ""REST"", ""SQL""]",34,18,,220000.0
+3,"[""Apache Maven"", ""REST"", ""Spring Framework""]",34,18,,300000.0
+3,"[""Apache Maven"", ""SQL"", ""Spring Boot""]",34,17,,215000.0
+3,"[""Atlassian Jira"", ""Java"", ""Spring Boot""]",34,12,,230000.0
+3,"[""Git"", ""JPA"", ""PostgreSQL""]",34,12,,181350.0
+3,"[""Gradle"", ""SQL"", ""Spring Framework""]",34,12,,217500.0
+3,"[""Hibernate"", ""Spring"", ""Spring Framework""]",34,11,,400000.0
+3,"[""Hibernate ORM"", ""Kafka"", ""REST""]",34,11,,200000.0
+3,"[""Java"", ""MySQL"", ""RabbitMQ""]",34,25,,250000.0
+3,"[""Java"", ""NoSQL"", ""PostgreSQL""]",34,19,,250000.0
+3,"[""Java"", ""NoSQL"", ""Spring Framework""]",34,12,,250000.0
+3,"[""Java"", ""REST"", ""Redis""]",34,12,,275000.0
+3,"[""Java"", ""Redis"", ""SQL""]",34,20,,250000.0
+3,"[""Java"", ""Spring Boot"", ""Spring Cloud""]",34,10,,285000.0
+3,"[""Linux"", ""Spring Boot"", ""Spring Framework""]",34,10,,185000.0
+3,"[""PostgreSQL"", ""SOAP"", ""SQL""]",34,15,,225000.0
+3,"[""Apache Kafka"", ""PostgreSQL"", ""RabbitMQ""]",33,11,,280000.0
+3,"[""Apache Maven"", ""Git"", ""Linux""]",33,12,,208750.0
+3,"[""Atlassian Jira"", ""Docker"", ""Java""]",33,13,,190000.0
+3,"[""CI/CD"", ""Git"", ""Java""]",33,11,,265350.0
+3,"[""Docker"", ""Elasticsearch"", ""PostgreSQL""]",33,20,,280000.0
+3,"[""Git"", ""Linux"", ""Spring Boot""]",33,10,,177500.0
+3,"[""Git"", ""Redis"", ""SQL""]",33,22,,250000.0
+3,"[""Gradle"", ""Java"", ""Kubernetes""]",33,10,,325000.0
+3,"[""Hibernate"", ""Kubernetes"", ""Spring Framework""]",33,17,,300000.0
+3,"[""Hibernate ORM"", ""JPA"", ""Spring Framework""]",33,12,,181350.0
+3,"[""Hibernate ORM"", ""Java"", ""SOAP""]",33,13,,200000.0
+3,"[""Java"", ""Maven"", ""ORACLE""]",33,11,,220000.0
+3,"[""Java"", ""NoSQL"", ""SQL""]",33,10,,233750.0
+3,"[""Java"", ""NoSQL"", ""Spring Boot""]",33,19,,250000.0
+3,"[""REST"", ""SQL"", ""Spring""]",33,11,,300000.0
+3,"[""Apache Kafka"", ""SQL"", ""Spring Framework""]",32,12,,270000.0
+3,"[""Apache Maven"", ""Kafka"", ""SQL""]",32,17,,250000.0
+3,"[""Docker"", ""Gradle"", ""Kafka""]",32,12,,295000.0
+3,"[""Git"", ""Java"", ""Microservices""]",32,12,,285000.0
+3,"[""Git"", ""Java"", ""Scrum""]",32,15,,200000.0
+3,"[""Git"", ""Kafka"", ""Spring""]",32,18,,300000.0
+3,"[""Git"", ""Maven"", ""Spring Boot""]",32,10,,178500.0
+3,"[""Git"", ""ORACLE"", ""SQL""]",32,11,,200000.0
+3,"[""Gradle"", ""Hibernate"", ""Spring Framework""]",32,13,,239250.0
+3,"[""Hibernate"", ""JUnit"", ""Spring Boot""]",32,18,,150000.0
+3,"[""Hibernate"", ""Maven"", ""PostgreSQL""]",32,12,,275000.0
+3,"[""Java"", ""Kotlin"", ""MySQL""]",32,17,,300000.0
+3,"[""Java"", ""Kubernetes"", ""Linux""]",32,14,,179437.5
+3,"[""Kafka"", ""Linux"", ""PostgreSQL""]",32,11,,174000.0
+3,"[""Kafka"", ""PostgreSQL"", ""SOAP""]",32,13,,220000.0
+3,"[""MongoDB"", ""PostgreSQL"", ""Spring Boot""]",32,10,,250000.0
+3,"[""ORACLE"", ""SQL"", ""Spring Framework""]",32,10,,200000.0
+3,"[""Redis"", ""SQL"", ""Spring Framework""]",32,21,,250000.0
+3,"[""Apache Kafka"", ""Git"", ""Spring Boot""]",31,14,,232500.0
+3,"[""Apache Maven"", ""Docker"", ""Kafka""]",31,17,,275000.0
+3,"[""Apache Maven"", ""Java"", ""Kubernetes""]",31,11,,300000.0
+3,"[""Apache Maven"", ""PostgreSQL"", ""REST""]",31,11,,210000.0
+3,"[""Docker"", ""Elasticsearch"", ""Spring Boot""]",31,22,,260000.0
+3,"[""Docker"", ""Git"", ""MySQL""]",31,25,,300000.0
+3,"[""Docker"", ""Maven"", ""PostgreSQL""]",31,11,,300000.0
+3,"[""Elasticsearch"", ""Git"", ""Java""]",31,16,,250000.0
+3,"[""Git"", ""Hibernate ORM"", ""JUnit""]",31,11,,182700.0
+3,"[""Git"", ""Java"", ""NoSQL""]",31,18,,233750.0
+3,"[""Git"", ""Spring"", ""Spring Boot""]",31,16,,250000.0
+3,"[""Hibernate"", ""Maven"", ""Spring Framework""]",31,13,,250000.0
+3,"[""Hibernate"", ""REST"", ""SQL""]",31,15,,250000.0
+3,"[""Hibernate ORM"", ""Java"", ""Maven""]",31,11,,200000.0
+3,"[""Java"", ""Microservices"", ""REST""]",31,18,,252500.0
+3,"[""Kafka"", ""REST"", ""Spring""]",31,13,,400000.0
+3,"[""Kafka"", ""SOAP"", ""SQL""]",31,12,,237500.0
+3,"[""Linux"", ""PostgreSQL"", ""REST""]",31,17,,225000.0
+3,"[""Maven"", ""PostgreSQL"", ""SQL""]",31,13,,240000.0
+3,"[""Maven"", ""Spring Boot"", ""Spring Framework""]",31,11,,250000.0
+3,"[""PostgreSQL"", ""Spring Framework"", ""Swagger""]",31,14,,200000.0
+3,"[""REST"", ""SQL"", ""ООП""]",31,12,,212500.0
+3,"[""Apache Tomcat"", ""Java"", ""PostgreSQL""]",30,10,,196800.0
+3,"[""CI/CD"", ""Docker"", ""Spring Framework""]",30,10,,217500.0
+3,"[""Docker"", ""Maven"", ""Spring Framework""]",30,12,,287500.0
+3,"[""Elasticsearch"", ""Git"", ""PostgreSQL""]",30,15,,250000.0
+3,"[""Git"", ""Java Core"", ""SQL""]",30,11,,250000.0
+3,"[""Git"", ""Linux"", ""ООП""]",30,16,,150000.0
+3,"[""Git"", ""PostgreSQL"", ""SOAP""]",30,15,,225000.0
+3,"[""Hibernate"", ""Java"", ""RabbitMQ""]",30,10,,300000.0
+3,"[""Hibernate"", ""Kubernetes"", ""PostgreSQL""]",30,14,,234900.0
+3,"[""Hibernate ORM"", ""JPA"", ""PostgreSQL""]",30,13,,180000.0
+3,"[""Hibernate ORM"", ""PostgreSQL"", ""Redis""]",30,15,,280000.0
+3,"[""Maven"", ""REST"", ""Spring Framework""]",30,10,,300000.0
+3,"[""MySQL"", ""PostgreSQL"", ""RabbitMQ""]",30,23,,300000.0
+3,"[""PostgreSQL"", ""REST"", ""ООП""]",30,12,,225000.0
+3,"[""REST"", ""Redis"", ""Spring Framework""]",30,13,,226200.0
+3,"[""Apache Maven"", ""Java SE"", ""Spring Framework""]",29,13,,300000.0
+3,"[""Apache Tomcat"", ""Java"", ""SQL""]",29,10,,234030.0
+3,"[""Atlassian Jira"", ""Docker"", ""Git""]",29,13,,190000.0
+3,"[""Docker"", ""Elasticsearch"", ""Git""]",29,13,,300000.0
+3,"[""Docker"", ""Hibernate"", ""SQL""]",29,16,,208750.0
+3,"[""Docker"", ""Java"", ""SOAP""]",29,15,,225000.0
+3,"[""Docker"", ""MySQL"", ""RabbitMQ""]",29,22,,300000.0
+3,"[""Docker"", ""MySQL"", ""Spring Boot""]",29,23,,300000.0
+3,"[""Docker"", ""REST"", ""SOAP""]",29,19,,215000.0
+3,"[""Docker"", ""Spring"", ""Spring Framework""]",29,12,,400000.0
+3,"[""Git"", ""HTML"", ""Java""]",29,12,,118500.0
+3,"[""Git"", ""Hibernate"", ""Maven""]",29,12,,217500.0
+3,"[""Hibernate"", ""JUnit"", ""PostgreSQL""]",29,15,,150000.0
+3,"[""Hibernate"", ""JUnit"", ""SQL""]",29,15,,180000.0
+3,"[""Hibernate ORM"", ""Linux"", ""PostgreSQL""]",29,12,,225000.0
+3,"[""Hibernate ORM"", ""PostgreSQL"", ""SOAP""]",29,13,,200000.0
+3,"[""JPA"", ""SQL"", ""Spring Framework""]",29,15,,182700.0
+3,"[""Kafka"", ""Maven"", ""Spring Framework""]",29,13,,300000.0
+3,"[""Linux"", ""REST"", ""SQL""]",29,16,,225000.0
+3,"[""MySQL"", ""RabbitMQ"", ""Spring Boot""]",29,24,,275000.0
+3,"[""REST"", ""SQL"", ""XML""]",29,12,,200000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Docker""]",28,11,,300000.0
+3,"[""Apache Maven"", ""Hibernate ORM"", ""REST""]",28,20,,212500.0
+3,"[""Apache Maven"", ""Java"", ""Spring""]",28,11,,217500.0
+3,"[""Atlassian Jira"", ""Git"", ""Spring Boot""]",28,12,,230000.0
+3,"[""Atlassian Jira"", ""Spring Boot"", ""Spring Framework""]",28,12,,230000.0
+3,"[""CSS"", ""HTML"", ""Java""]",28,13,,100000.0
+3,"[""Docker"", ""Hibernate"", ""REST""]",28,18,,250000.0
+3,"[""Docker"", ""Microservices"", ""SQL""]",28,11,,250000.0
+3,"[""Docker"", ""Redis"", ""Spring Boot""]",28,10,,195000.0
+3,"[""Git"", ""Microservices"", ""Spring Framework""]",28,11,,280000.0
+3,"[""Git"", ""MySQL"", ""Spring Boot""]",28,24,,275000.0
+3,"[""Hibernate"", ""Kafka"", ""Kubernetes""]",28,16,,300000.0
+3,"[""Hibernate"", ""REST"", ""Spring Boot""]",28,12,,270000.0
+3,"[""Hibernate ORM"", ""JUnit"", ""PostgreSQL""]",28,14,,180000.0
+3,"[""Hibernate ORM"", ""REST"", ""SOAP""]",28,11,,225000.0
+3,"[""JSON API"", ""Java"", ""Spring Framework""]",28,13,,250000.0
+3,"[""Java"", ""Kafka"", ""MySQL""]",28,14,,287500.0
+3,"[""Java"", ""Kafka"", ""XML""]",28,15,,215000.0
+3,"[""MongoDB"", ""PostgreSQL"", ""SQL""]",28,10,,250000.0
+3,"[""MySQL"", ""PostgreSQL"", ""Spring Boot""]",28,23,,300000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Spring Boot""]",27,12,,218090.0
+3,"[""Apache Kafka"", ""Hibernate"", ""Spring Framework""]",27,11,,300000.0
+3,"[""Apache Maven"", ""Docker"", ""RabbitMQ""]",27,15,,390000.0
+3,"[""Apache Maven"", ""Java"", ""ООП""]",27,10,,176125.0
+3,"[""Docker"", ""Gradle"", ""Kubernetes""]",27,10,,325000.0
+3,"[""Docker"", ""Kafka"", ""Linux""]",27,10,,162000.0
+3,"[""Docker"", ""Kotlin"", ""MySQL""]",27,17,,300000.0
+3,"[""Elasticsearch"", ""Java"", ""Spring Framework""]",27,10,,250000.0
+3,"[""Git"", ""Hibernate ORM"", ""JPA""]",27,11,,180000.0
+3,"[""Gradle"", ""Hibernate"", ""PostgreSQL""]",27,12,,275000.0
+3,"[""Hibernate"", ""Kubernetes"", ""Spring Boot""]",27,15,,290000.0
+3,"[""Hibernate ORM"", ""Java"", ""Redis""]",27,15,,280000.0
+3,"[""Java"", ""NoSQL"", ""RabbitMQ""]",27,13,,300000.0
+3,"[""Kafka"", ""Spring"", ""Spring Framework""]",27,11,,400000.0
+3,"[""Microservices"", ""REST"", ""Spring Framework""]",27,13,,290000.0
+3,"[""PostgreSQL"", ""Redis"", ""SQL""]",27,17,,250000.0
+3,"[""RabbitMQ"", ""SQL"", ""Spring""]",27,13,,300000.0
+3,"[""Apache Kafka"", ""Hibernate"", ""PostgreSQL""]",26,10,,180000.0
+3,"[""Apache Maven"", ""Hibernate"", ""SQL""]",26,14,,233750.0
+3,"[""Atlassian Jira"", ""PostgreSQL"", ""SQL""]",26,13,,182700.0
+3,"[""Backend"", ""Git"", ""Java""]",26,10,,270000.0
+3,"[""Docker"", ""Kubernetes"", ""Linux""]",26,11,,150000.0
+3,"[""Docker"", ""ORACLE"", ""SQL""]",26,10,,235000.0
+3,"[""Docker"", ""REST"", ""Spring""]",26,15,,391500.0
+3,"[""Git"", ""Hibernate"", ""REST""]",26,10,,200000.0
+3,"[""Git"", ""Kotlin"", ""RabbitMQ""]",26,18,,300000.0
+3,"[""Git"", ""MySQL"", ""SQL""]",26,18,,287500.0
+3,"[""Gradle"", ""Java"", ""Spring""]",26,11,,300000.0
+3,"[""Hibernate ORM"", ""JUnit"", ""SQL""]",26,12,,181350.0
+3,"[""Hibernate ORM"", ""Maven"", ""PostgreSQL""]",26,10,,172500.0
+3,"[""Hibernate ORM"", ""SQL"", ""ООП""]",26,13,,225000.0
+3,"[""Java"", ""Kotlin"", ""Английский язык""]",26,12,,151125.0
+3,"[""Java"", ""SQL"", ""Unit Testing""]",26,16,,200000.0
+3,"[""Java"", ""Spring Data"", ""Spring Framework""]",26,10,,185000.0
+3,"[""Kotlin"", ""MySQL"", ""PostgreSQL""]",26,17,,300000.0
+3,"[""Kubernetes"", ""Spring"", ""Spring Boot""]",26,11,,300000.0
+3,"[""Linux"", ""SQL"", ""ООП""]",26,12,,212500.0
+3,"[""NoSQL"", ""SQL"", ""Spring Framework""]",26,12,,200000.0
+3,"[""REST"", ""Spring"", ""Spring Framework""]",26,11,,400000.0
+3,"[""Apache Kafka"", ""Docker"", ""RabbitMQ""]",25,10,,300000.0
+3,"[""Apache Kafka"", ""PostgreSQL"", ""SQL""]",25,13,,200000.0
+3,"[""Apache Maven"", ""Docker"", ""Hibernate ORM""]",25,16,,237500.0
+3,"[""Apache Maven"", ""Docker"", ""Kubernetes""]",25,11,,300000.0
+3,"[""Apache Maven"", ""Docker"", ""SQL""]",25,14,,237500.0
+3,"[""CI/CD"", ""Git"", ""SQL""]",25,11,,200000.0
+3,"[""Docker"", ""Git"", ""SOAP""]",25,13,,200000.0
+3,"[""Docker"", ""Redis"", ""Spring Framework""]",25,10,,200000.0
+3,"[""Git"", ""MySQL"", ""RabbitMQ""]",25,23,,300000.0
+3,"[""Git"", ""PostgreSQL"", ""Scrum""]",25,13,,200000.0
+3,"[""Gradle"", ""PostgreSQL"", ""SQL""]",25,11,,217500.0
+3,"[""HTML"", ""Java"", ""PostgreSQL""]",25,14,,150000.0
+3,"[""Hibernate"", ""Java"", ""Microservices""]",25,15,,300000.0
+3,"[""Hibernate ORM"", ""Redis"", ""Spring Framework""]",25,15,,280000.0
+3,"[""JDBC"", ""Java"", ""Spring Framework""]",25,10,,265000.0
+3,"[""JUnit"", ""SQL"", ""Spring Boot""]",25,15,,250000.0
+3,"[""Java"", ""MongoDB"", ""Redis""]",25,10,,282500.0
+3,"[""Kafka"", ""REST"", ""XML""]",25,13,,200000.0
+3,"[""Kotlin"", ""MySQL"", ""RabbitMQ""]",25,17,,300000.0
+3,"[""Kotlin"", ""MySQL"", ""Spring Boot""]",25,17,,300000.0
+3,"[""Linux"", ""PostgreSQL"", ""Spring Boot""]",25,10,,172000.0
+3,"[""Linux"", ""REST"", ""Spring Framework""]",25,11,,300000.0
+3,"[""PostgreSQL"", ""REST"", ""XML""]",25,14,,190000.0
+3,"[""SQL"", ""Spring Boot"", ""ООП""]",25,11,,150000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""RabbitMQ""]",24,11,,300000.0
+3,"[""Apache Maven"", ""Docker"", ""REST""]",24,13,,225000.0
+3,"[""Apache Maven"", ""Hibernate ORM"", ""Spring Boot""]",24,14,,212500.0
+3,"[""Apache Maven"", ""Java"", ""Java SE""]",24,13,,300000.0
+3,"[""Apache Maven"", ""RabbitMQ"", ""Spring Boot""]",24,13,,300000.0
+3,"[""Backend"", ""Java"", ""Spring Framework""]",24,10,,270000.0
+3,"[""Docker"", ""Java"", ""Английский язык""]",24,13,,152250.0
+3,"[""Docker"", ""Kafka"", ""MySQL""]",24,14,,287500.0
+3,"[""Git"", ""Java"", ""React""]",24,10,,230000.0
+3,"[""Git"", ""REST"", ""Redis""]",24,14,,234900.0
+3,"[""Gradle"", ""Hibernate"", ""SQL""]",24,12,,233750.0
+3,"[""HTTP"", ""Java"", ""SQL""]",24,10,,155000.0
+3,"[""Hibernate"", ""RabbitMQ"", ""Spring Framework""]",24,10,,300000.0
+3,"[""Java"", ""MySQL"", ""Spring""]",24,11,,300000.0
+3,"[""Kotlin"", ""SQL"", ""Spring""]",24,12,,291375.0
+3,"[""PostgreSQL"", ""React"", ""Spring Framework""]",24,11,,170000.0
+3,"[""Apache Kafka"", ""JUnit"", ""Java""]",23,11,,190000.0
+3,"[""Apache Maven"", ""Git"", ""ООП""]",23,11,,200000.0
+3,"[""Apache Maven"", ""Hibernate"", ""Spring Framework""]",23,11,,300000.0
+3,"[""Atlassian Jira"", ""Docker"", ""PostgreSQL""]",23,10,,182500.0
+3,"[""CSS"", ""HTML"", ""SQL""]",23,11,,90000.0
+3,"[""Docker"", ""Microservices"", ""REST""]",23,15,,250000.0
+3,"[""Git"", ""RabbitMQ"", ""Spring""]",23,10,,300000.0
+3,"[""Hibernate"", ""Hibernate ORM"", ""Java""]",23,10,,180000.0
+3,"[""Hibernate"", ""Kafka"", ""REST""]",23,12,,400000.0
+3,"[""Hibernate"", ""SQL"", ""Spring""]",23,10,,270000.0
+3,"[""Hibernate ORM"", ""REST"", ""ООП""]",23,10,,225600.0
+3,"[""Java"", ""Kafka"", ""Swagger""]",23,11,,215000.0
+3,"[""Java"", ""Linux"", ""Redis""]",23,10,,300000.0
+3,"[""Maven"", ""PostgreSQL"", ""REST""]",23,10,,300000.0
+3,"[""Microservices"", ""PostgreSQL"", ""REST""]",23,13,,255000.0
+3,"[""Android"", ""Java"", ""Kotlin""]",22,10,,150000.0
+3,"[""Apache Kafka"", ""Java"", ""Kafka""]",22,10,,300000.0
+3,"[""Atlassian Jira"", ""Java"", ""RabbitMQ""]",22,10,,230000.0
+3,"[""Docker"", ""Java"", ""Scrum""]",22,10,,200000.0
+3,"[""Elasticsearch"", ""Git"", ""Spring Boot""]",22,13,,250000.0
+3,"[""Git"", ""JDBC"", ""Java""]",22,10,,290000.0
+3,"[""Git"", ""JSON API"", ""Java""]",22,12,,290000.0
+3,"[""Gradle"", ""Hibernate"", ""Spring Boot""]",22,12,,250000.0
+3,"[""Gradle"", ""PostgreSQL"", ""REST""]",22,10,,345750.0
+3,"[""Gradle"", ""REST"", ""Spring Framework""]",22,10,,345750.0
+3,"[""Hibernate"", ""Java"", ""Linux""]",22,12,,217500.0
+3,"[""Hibernate"", ""Kafka"", ""Spring""]",22,12,,400000.0
+3,"[""Hibernate"", ""Maven"", ""Spring Boot""]",22,14,,275000.0
+3,"[""Hibernate"", ""Microservices"", ""Spring Boot""]",22,14,,300000.0
+3,"[""Hibernate"", ""Microservices"", ""Spring Framework""]",22,12,,300000.0
+3,"[""JPA"", ""PostgreSQL"", ""SQL""]",22,11,,182700.0
+3,"[""JSON"", ""REST"", ""SQL""]",22,10,,160000.0
+3,"[""Java"", ""Kotlin"", ""Maven""]",22,11,,220000.0
+3,"[""Java"", ""Kotlin"", ""NoSQL""]",22,13,,300000.0
+3,"[""Java"", ""Linux"", ""MongoDB""]",22,11,,110000.0
+3,"[""Java"", ""Linux"", ""MySQL""]",22,12,,125000.0
+3,"[""Jenkins"", ""Kafka"", ""SQL""]",22,10,,295000.0
+3,"[""Kotlin"", ""ORACLE"", ""Spring Boot""]",22,11,,230000.0
+3,"[""Kubernetes"", ""REST"", ""SQL""]",22,13,,290000.0
+3,"[""Kubernetes"", ""RabbitMQ"", ""SQL""]",22,12,,255000.0
+3,"[""Linux"", ""REST"", ""ООП""]",22,12,,212500.0
+3,"[""Maven"", ""ORACLE"", ""Spring Boot""]",22,11,,220000.0
+3,"[""REST"", ""Spring Framework"", ""XML""]",22,13,,190000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""JUnit""]",21,11,,190000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Kubernetes""]",21,10,,300000.0
+3,"[""Apache Maven"", ""Git"", ""Java SE""]",21,13,,300000.0
+3,"[""Apache Maven"", ""Kubernetes"", ""Spring Framework""]",21,10,,300000.0
+3,"[""Backend"", ""Git"", ""Spring Framework""]",21,10,,270000.0
+3,"[""Docker"", ""Hibernate"", ""Maven""]",21,12,,250000.0
+3,"[""Docker"", ""Hibernate"", ""SOAP""]",21,10,,200000.0
+3,"[""Docker"", ""Hibernate"", ""Spring""]",21,10,,400000.0
+3,"[""Git"", ""Java"", ""Spring Data""]",21,13,,150000.0
+3,"[""Git"", ""NoSQL"", ""PostgreSQL""]",21,14,,250000.0
+3,"[""Git"", ""REST API"", ""Spring Boot""]",21,10,,150000.0
+3,"[""Git"", ""SQL"", ""Unit Testing""]",21,13,,200000.0
+3,"[""Git"", ""SQL"", ""Английский язык""]",21,11,,152250.0
+3,"[""Grafana"", ""Java"", ""Spring Boot""]",21,12,,280000.0
+3,"[""Hibernate"", ""Java"", ""Spring Cloud""]",21,10,,213750.0
+3,"[""Hibernate ORM"", ""REST"", ""Spring Boot""]",21,10,,232500.0
+3,"[""Hibernate ORM"", ""SOAP"", ""SQL""]",21,11,,225000.0
+3,"[""Java"", ""Linux"", ""SOAP""]",21,11,,225000.0
+3,"[""Java"", ""Python"", ""SQL""]",21,10,,145687.5
+3,"[""Java"", ""Spring Boot"", ""Unit Testing""]",21,11,,210000.0
+3,"[""Kafka"", ""MySQL"", ""PostgreSQL""]",21,13,,275000.0
+3,"[""Kafka"", ""PostgreSQL"", ""XML""]",21,14,,207500.0
+3,"[""Kafka"", ""Spring Framework"", ""Swagger""]",21,11,,215000.0
+3,"[""Linux"", ""PostgreSQL"", ""ООП""]",21,13,,200000.0
+3,"[""Microservices"", ""REST"", ""SQL""]",21,12,,250000.0
+3,"[""REST"", ""SOAP"", ""XML""]",21,10,,200000.0
+3,"[""Apache Kafka"", ""JUnit"", ""PostgreSQL""]",20,11,,190000.0
+3,"[""Apache Kafka"", ""Kubernetes"", ""RabbitMQ""]",20,12,,300000.0
+3,"[""Apache Maven"", ""Kafka"", ""REST""]",20,11,,225000.0
+3,"[""Docker"", ""Git"", ""Redis""]",20,12,,200000.0
+3,"[""Docker"", ""Java"", ""NoSQL""]",20,11,,300000.0
+3,"[""Docker"", ""SOAP"", ""SQL""]",20,14,,200000.0
+3,"[""Docker"", ""SOAP"", ""Spring Framework""]",20,11,,215000.0
+3,"[""Elasticsearch"", ""Java"", ""Kotlin""]",20,13,,290000.0
+3,"[""Git"", ""Hibernate ORM"", ""Maven""]",20,10,,202500.0
+3,"[""Git"", ""Java"", ""Python""]",20,10,,74000.0
+3,"[""Git"", ""Kotlin"", ""MySQL""]",20,17,,300000.0
+3,"[""Git"", ""Scrum"", ""Spring Framework""]",20,11,,200000.0
+3,"[""Hibernate"", ""Java"", ""Mockito""]",20,12,,245000.0
+3,"[""JSON"", ""SQL"", ""XML""]",20,10,,200000.0
+3,"[""JSON API"", ""Java"", ""PostgreSQL""]",20,13,,175000.0
+3,"[""Java Core"", ""SQL"", ""Spring Framework""]",20,11,,250000.0
+3,"[""MySQL"", ""PostgreSQL"", ""SQL""]",20,14,,262500.0
+3,"[""NoSQL"", ""PostgreSQL"", ""RabbitMQ""]",20,11,,300000.0
+3,"[""NoSQL"", ""PostgreSQL"", ""Spring Boot""]",20,14,,250000.0
+3,"[""PostgreSQL"", ""SQL"", ""XML""]",20,10,,212500.0
+3,"[""REST"", ""Redis"", ""SQL""]",20,13,,250000.0
+3,"[""SQL"", ""Spring Framework"", ""Unit Testing""]",20,15,,200000.0
+3,"[""Apache Maven"", ""Hibernate"", ""PostgreSQL""]",19,11,,180000.0
+3,"[""Docker"", ""Git"", ""NoSQL""]",19,15,,250000.0
+3,"[""Docker"", ""PostgreSQL"", ""SOAP""]",19,12,,207500.0
+3,"[""Elasticsearch"", ""Kotlin"", ""PostgreSQL""]",19,12,,295000.0
+3,"[""Git"", ""Hibernate ORM"", ""Linux""]",19,12,,225000.0
+3,"[""Git"", ""Linux"", ""MySQL""]",19,11,,147900.0
+3,"[""Git"", ""Linux"", ""Redis""]",19,11,,300000.0
+3,"[""Kafka"", ""Microservices"", ""REST""]",19,13,,290000.0
+3,"[""Kotlin"", ""MongoDB"", ""Spring Framework""]",19,10,,225000.0
+3,"[""Microservices"", ""REST"", ""Spring Boot""]",19,13,,255000.0
+3,"[""Apache Kafka"", ""Docker"", ""SQL""]",18,11,,220000.0
+3,"[""Atlassian Jira"", ""RabbitMQ"", ""Spring Framework""]",18,10,,230000.0
+3,"[""Docker"", ""Elasticsearch"", ""Kotlin""]",18,12,,295000.0
+3,"[""Docker"", ""Git"", ""ООП""]",18,11,,200000.0
+3,"[""Docker"", ""Hibernate"", ""Microservices""]",18,12,,300000.0
+3,"[""Docker"", ""Java"", ""Swagger""]",18,10,,210000.0
+3,"[""Hibernate"", ""Hibernate ORM"", ""PostgreSQL""]",18,10,,180000.0
+3,"[""Hibernate"", ""Maven"", ""SQL""]",18,10,,228750.0
+3,"[""Hibernate"", ""Microservices"", ""PostgreSQL""]",18,10,,275000.0
+3,"[""Hibernate"", ""REST"", ""Spring""]",18,11,,400000.0
+3,"[""Hibernate ORM"", ""Java"", ""Jenkins""]",18,10,,304500.0
+3,"[""Java"", ""Kubernetes"", ""Swagger""]",18,11,,215000.0
+3,"[""Kafka"", ""MySQL"", ""Spring Boot""]",18,11,,300000.0
+3,"[""Kotlin"", ""Spring"", ""Spring Boot""]",18,10,,300000.0
+3,"[""Kubernetes"", ""REST"", ""Spring""]",18,10,,400000.0
+3,"[""Kubernetes"", ""Spring Framework"", ""Swagger""]",18,11,,215000.0
+3,"[""Spring Boot"", ""Spring Framework"", ""Unit Testing""]",18,10,,200000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""SQL""]",17,12,,225000.0
+3,"[""Apache Kafka"", ""Docker"", ""Hibernate""]",17,10,,300000.0
+3,"[""Git"", ""Hibernate ORM"", ""Redis""]",17,10,,271800.0
+3,"[""Git"", ""Hibernate ORM"", ""SOAP""]",17,10,,225000.0
+3,"[""Git"", ""Kotlin"", ""Spring""]",17,14,,300000.0
+3,"[""Git"", ""Linux"", ""SOAP""]",17,11,,225000.0
+3,"[""Git"", ""MySQL"", ""Spring""]",17,11,,300000.0
+3,"[""Git"", ""NoSQL"", ""Spring Boot""]",17,14,,250000.0
+3,"[""Hibernate"", ""Microservices"", ""REST""]",17,10,,275000.0
+3,"[""Hibernate"", ""REST"", ""SOAP""]",17,10,,250000.0
+3,"[""Hibernate ORM"", ""Java EE"", ""SQL""]",17,10,,212500.0
+3,"[""Kafka"", ""MySQL"", ""RabbitMQ""]",17,11,,300000.0
+3,"[""Kotlin"", ""NoSQL"", ""Spring Boot""]",17,11,,300000.0
+3,"[""PostgreSQL"", ""SQL"", ""Unit Testing""]",17,14,,205000.0
+3,"[""REST"", ""Redis"", ""SOAP""]",17,10,,210000.0
+3,"[""Apache Kafka"", ""Hibernate"", ""SQL""]",16,11,,180000.0
+3,"[""Docker"", ""Java"", ""Java EE""]",16,10,,200000.0
+3,"[""Docker"", ""NoSQL"", ""RabbitMQ""]",16,10,,300000.0
+3,"[""Docker"", ""Spring Framework"", ""Swagger""]",16,10,,210000.0
+3,"[""Elasticsearch"", ""Kotlin"", ""Spring Boot""]",16,12,,295000.0
+3,"[""Git"", ""Kafka"", ""MySQL""]",16,14,,287500.0
+3,"[""Hibernate"", ""Maven"", ""REST""]",16,10,,300000.0
+3,"[""Hibernate"", ""Maven"", ""Spring""]",16,11,,300000.0
+3,"[""Hibernate"", ""SOAP"", ""SQL""]",16,10,,250000.0
+3,"[""Java"", ""Maven"", ""Microservices""]",16,10,,374100.0
+3,"[""Java"", ""Mockito"", ""SQL""]",16,10,,180000.0
+3,"[""Kotlin"", ""NoSQL"", ""PostgreSQL""]",16,10,,300000.0
+3,"[""Kotlin"", ""SQL"", ""Английский язык""]",16,10,,151125.0
+3,"[""NoSQL"", ""RabbitMQ"", ""Spring Boot""]",16,11,,300000.0
+3,"[""Apache Kafka"", ""Apache Maven"", ""Hibernate""]",15,12,,290000.0
+3,"[""Apache Kafka"", ""Hibernate"", ""Kubernetes""]",15,11,,300000.0
+3,"[""Apache Maven"", ""PostgreSQL"", ""ООП""]",15,10,,212500.0
+3,"[""Atlassian Jira"", ""Git"", ""RabbitMQ""]",15,10,,230000.0
+3,"[""Docker"", ""Kafka"", ""SOAP""]",15,12,,225000.0
+3,"[""Elasticsearch"", ""Java"", ""RabbitMQ""]",15,11,,300000.0
+3,"[""Elasticsearch"", ""PostgreSQL"", ""RabbitMQ""]",15,11,,300000.0
+3,"[""Git"", ""NoSQL"", ""RabbitMQ""]",15,10,,300000.0
+3,"[""Hibernate ORM"", ""JPA"", ""SQL""]",15,11,,182700.0
+3,"[""JSON API"", ""PostgreSQL"", ""SQL""]",15,11,,200000.0
+3,"[""Java"", ""MySQL"", ""NoSQL""]",15,12,,275000.0
+3,"[""Linux"", ""REST"", ""SOAP""]",15,11,,225000.0
+3,"[""MySQL"", ""PostgreSQL"", ""Spring""]",15,10,,300000.0
+3,"[""Docker"", ""Elasticsearch"", ""SQL""]",14,11,,250000.0
+3,"[""Docker"", ""MySQL"", ""SQL""]",14,13,,300000.0
+3,"[""Docker"", ""NoSQL"", ""PostgreSQL""]",14,10,,300000.0
+3,"[""Docker"", ""NoSQL"", ""Spring Boot""]",14,10,,300000.0
+3,"[""Docker"", ""REST"", ""XML""]",14,11,,200000.0
+3,"[""Elasticsearch"", ""Git"", ""RabbitMQ""]",14,10,,300000.0
+3,"[""Git"", ""JSON API"", ""PostgreSQL""]",14,10,,240000.0
+3,"[""Git"", ""JSON API"", ""SQL""]",14,12,,290000.0
+3,"[""Git"", ""MySQL"", ""NoSQL""]",14,12,,275000.0
+3,"[""Git"", ""Spring Data"", ""Spring Framework""]",14,10,,185000.0
+3,"[""Hibernate ORM"", ""Linux"", ""SQL""]",14,11,,225000.0
+3,"[""JSON API"", ""Java"", ""Linux""]",14,10,,250000.0
+3,"[""JSON API"", ""Linux"", ""SQL""]",14,10,,250000.0
+3,"[""Kafka"", ""MySQL"", ""SQL""]",14,13,,300000.0
+3,"[""Maven"", ""Spring"", ""Spring Boot""]",14,10,,275000.0
+3,"[""Apache Kafka"", ""Kafka"", ""Kubernetes""]",13,10,,300000.0
+3,"[""Docker"", ""Elasticsearch"", ""RabbitMQ""]",13,10,,300000.0
+3,"[""Docker"", ""SQL"", ""XML""]",13,10,,200000.0
+3,"[""Git"", ""Kotlin"", ""NoSQL""]",13,10,,300000.0
+3,"[""Hibernate"", ""JUnit"", ""Spring""]",13,10,,145000.0
+3,"[""JUnit"", ""Spring"", ""Spring Boot""]",13,10,,145000.0
+3,"[""Kotlin"", ""Maven"", ""Spring Boot""]",13,10,,220000.0
+3,"[""Kotlin"", ""NoSQL"", ""RabbitMQ""]",13,10,,300000.0
+3,"[""Maven"", ""Microservices"", ""Spring Boot""]",13,10,,374100.0
+3,"[""MySQL"", ""NoSQL"", ""PostgreSQL""]",13,10,,300000.0
+3,"[""MySQL"", ""NoSQL"", ""Spring Boot""]",13,11,,300000.0
+3,"[""MySQL"", ""RabbitMQ"", ""SQL""]",13,11,,300000.0
+3,"[""MySQL"", ""SQL"", ""Spring Boot""]",13,11,,300000.0
+3,"[""PostgreSQL"", ""Spring Boot"", ""Unit Testing""]",13,10,,212500.0
+3,"[""SQL"", ""Spring Boot"", ""Unit Testing""]",13,10,,200000.0
+3,"[""Docker"", ""Elasticsearch"", ""Kafka""]",12,10,,250000.0
+3,"[""Hibernate"", ""Maven"", ""Microservices""]",12,10,,374100.0
+3,"[""Hibernate ORM"", ""Linux"", ""ООП""]",12,10,,212500.0
+3,"[""Redis"", ""SOAP"", ""SQL""]",12,10,,210000.0
+3,"[""Apache Kafka"", ""Docker"", ""Kafka""]",11,11,,300000.0
+3,"[""Apache Kafka"", ""Kafka"", ""Spring""]",11,11,,250000.0
+3,"[""Docker"", ""MySQL"", ""NoSQL""]",11,10,,300000.0
+3,"[""Elasticsearch"", ""Git"", ""MySQL""]",11,10,,300000.0
+3,"[""Elasticsearch"", ""Java"", ""MySQL""]",11,10,,300000.0
+3,"[""Elasticsearch"", ""RabbitMQ"", ""Spring Boot""]",11,10,,300000.0
+3,"[""Hibernate"", ""Kubernetes"", ""REST""]",11,10,,400000.0
+3,"[""Linux"", ""PostgreSQL"", ""SOAP""]",11,11,,225000.0
+3,"[""Git"", ""JSON API"", ""Linux""]",10,10,,250000.0
+3,"[""Kafka"", ""Kubernetes"", ""Swagger""]",10,10,,215000.0
+3,"[""Kubernetes"", ""Microservices"", ""REST""]",10,10,,295000.0

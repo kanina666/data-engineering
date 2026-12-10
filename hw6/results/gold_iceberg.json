@@ -1,0 +1,155 @@
+{
+  "table_uuid": "1a54ec2c-c1e8-4f68-84af-4f71dee9d514",
+  "current_snapshot_id": 1161390410487597642,
+  "snapshots": [
+    {
+      "committed_at": "2026-12-10 14:08:03.246000",
+      "snapshot_id": 980793776173662509,
+      "parent_id": null,
+      "operation": "append",
+      "manifest_list": "file:///lake/warehouse/vacancies/gold/metadata/snap-980793776173662509-0-0130c3fa-a3a7-4a47-b5ce-178150049c0f.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "758139"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "159591"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "159591"
+        ],
+        [
+          "total-files-size",
+          "758139"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-10 14:08:13.007000",
+      "snapshot_id": 1161390410487597642,
+      "parent_id": 980793776173662509,
+      "operation": "overwrite",
+      "manifest_list": "file:/lake/warehouse/vacancies/gold/metadata/snap-1161390410487597642-1-7efa41ce-523e-4dd5-8cc1-1b2740da18fb.avro",
+      "summary": [
+        [
+          "spark.app.id",
+          "local-1796911656651"
+        ],
+        [
+          "added-data-files",
+          "5"
+        ],
+        [
+          "deleted-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "159591"
+        ],
+        [
+          "deleted-records",
+          "159591"
+        ],
+        [
+          "added-files-size",
+          "817843"
+        ],
+        [
+          "removed-files-size",
+          "758139"
+        ],
+        [
+          "changed-partition-count",
+          "1"
+        ],
+        [
+          "total-records",
+          "159591"
+        ],
+        [
+          "total-files-size",
+          "817843"
+        ],
+        [
+          "total-data-files",
+          "5"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ],
+        [
+          "engine-version",
+          "3.5.8"
+        ],
+        [
+          "app-id",
+          "local-1796911656651"
+        ],
+        [
+          "engine-name",
+          "spark"
+        ],
+        [
+          "iceberg-version",
+          "Apache Iceberg 1.10.1 (commit ccb8bc435062171e64bc8b7e5f56e6aed9c5b934)"
+        ]
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "name": "hw3",
+      "type": "TAG",
+      "snapshot_id": 980793776173662509,
+      "max_reference_age_in_ms": null,
+      "min_snapshots_to_keep": null,
+      "max_snapshot_age_in_ms": null
+    },
+    {
+      "name": "main",
+      "type": "BRANCH",
+      "snapshot_id": 1161390410487597642,
+      "max_reference_age_in_ms": null,
+      "min_snapshots_to_keep": null,
+      "max_snapshot_age_in_ms": null
+    }
+  ],
+  "partition_spec": {
+    "spec-id": 0,
+    "fields": []
+  },
+  "metadata_file": "00003-e37b6596-5a66-4d9e-a2fb-973b3b3611c0.metadata.json"
+}
