@@ -1,0 +1,22 @@
+  Model
+    architecture        qwen2
+    parameters          1.5B
+    context length      32768
+    embedding length    1536
+    quantization        Q4_K_M
+
+  Capabilities
+    completion
+    tools
+
+  System
+    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.
+
+  License
+    Apache License
+    Version 2.0, January 2004
+    ...
+
+ollama version is 0.13.3
+NAME            ID              SIZE      PROCESSOR    CONTEXT    UNTIL
+qwen2.5:1.5b    65ec06548149    1.9 GB    100% GPU     16384      9 minutes from now

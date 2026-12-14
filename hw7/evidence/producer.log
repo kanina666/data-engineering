@@ -1,0 +1,4 @@
+ Container hw7stream-app-run-e4b14302c88c Creating
+ Container hw7stream-app-run-e4b14302c88c Created
+%4|1797260545.297|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:9092/1: Broker: Coordinator load in progress: retrying
+{"at": "2026-12-14T15:02:25.839+00:00", "event": "sent", "count": 150, "first_offset": 0, "last_offset": 149}

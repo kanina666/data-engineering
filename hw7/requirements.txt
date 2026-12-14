@@ -1,0 +1,5 @@
+confluent-kafka==2.12.2
+jsonschema==4.25.1
+pyiceberg[pyarrow,sql-sqlite]==0.10.0
+pyarrow==21.0.0
+SQLAlchemy==2.0.44
