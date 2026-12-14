@@ -1,0 +1,101 @@
+2026-12-14T18:02:33+03:00 before_stop iceberg_rows=3
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          4               150             146             rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:02:48+03:00 before_stop iceberg_rows=26
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          28              150             122             rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:03:03+03:00 before_stop iceberg_rows=56
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          56              150             94              rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:03:19+03:00 stopped iceberg_rows=77
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:03:23+03:00 paused iceberg_rows=77
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:03:38+03:00 paused iceberg_rows=77
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:03:53+03:00 paused iceberg_rows=77
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              rdkafka-ea4d55d1-7661-4e92-94ca-9a820a88a54b /172.31.0.4     rdkafka
+
+2026-12-14T18:04:08+03:00 paused iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:04:23+03:00 paused iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:04:39+03:00 paused iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:04:53+03:00 paused iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:05:08+03:00 paused iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:05:20+03:00 before_restart iceberg_rows=77
+
+Consumer group 'hw7-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          77              150             73              -               -               -
+
+2026-12-14T18:05:26+03:00 after_restart iceberg_rows=80
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          80              150             70              rdkafka-b95050cc-5c46-4707-96c4-97bcb80c1308 /172.31.0.4     rdkafka
+
+2026-12-14T18:05:41+03:00 after_restart iceberg_rows=106
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          105             150             45              rdkafka-b95050cc-5c46-4707-96c4-97bcb80c1308 /172.31.0.4     rdkafka
+
+2026-12-14T18:05:56+03:00 after_restart iceberg_rows=129
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          129             150             21              rdkafka-b95050cc-5c46-4707-96c4-97bcb80c1308 /172.31.0.4     rdkafka
+
+2026-12-14T18:06:12+03:00 after_restart iceberg_rows=150
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-b95050cc-5c46-4707-96c4-97bcb80c1308 /172.31.0.4     rdkafka
+
+2026-12-14T18:06:17+03:00 finished iceberg_rows=150
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision    vacancies       0          150             150             0               rdkafka-b95050cc-5c46-4707-96c4-97bcb80c1308 /172.31.0.4     rdkafka
