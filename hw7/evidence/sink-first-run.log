@@ -1,0 +1,40 @@
+┏━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃    ┃ Table field                     ┃ Dataframe field                 ┃
+┡━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ x  │ 1: vacancy_id: required long    │ 1: vacancy_id: optional long    │
+│ x  │ 2: grade: required string       │ 2: grade: optional string       │
+│ x  │ 3: work_format: required string │ 3: work_format: optional string │
+│ x  │ 4: model: required string       │ 4: model: optional string       │
+│ x  │ 5: answered_at: required string │ 5: answered_at: optional string │
+└────┴─────────────────────────────────┴─────────────────────────────────┘
+Traceback (most recent call last):
+  File "/app/scripts/sink.py", line 92, in <module>
+    main()
+  File "/app/scripts/sink.py", line 66, in main
+    table.append(pa.Table.from_pylist(list(pending.values()), schema=ARROW_SCHEMA))
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/table/__init__.py", line 1362, in append
+    tx.append(df=df, snapshot_properties=snapshot_properties, branch=branch)
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/table/__init__.py", line 475, in append
+    _check_pyarrow_schema_compatible(
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/io/pyarrow.py", line 2629, in _check_pyarrow_schema_compatible
+    _check_schema_compatible(requested_schema, provided_schema)
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/schema.py", line 1718, in _check_schema_compatible
+    pre_order_visit(requested_schema, _SchemaCompatibilityVisitor(provided_schema))
+  File "/usr/local/lib/python3.11/functools.py", line 909, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/schema.py", line 948, in _
+    return visitor.schema(obj, lambda: pre_order_visit(obj.as_struct(), visitor))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/pyiceberg/schema.py", line 1787, in schema
+    raise ValueError(f"Mismatch in fields:\n{self.console.export_text()}")
+ValueError: Mismatch in fields:
+┏━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃    ┃ Table field                     ┃ Dataframe field                 ┃
+┡━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ x  │ 1: vacancy_id: required long    │ 1: vacancy_id: optional long    │
+│ x  │ 2: grade: required string       │ 2: grade: optional string       │
+│ x  │ 3: work_format: required string │ 3: work_format: optional string │
+│ x  │ 4: model: required string       │ 4: model: optional string       │
+│ x  │ 5: answered_at: required string │ 5: answered_at: optional string │
+└────┴─────────────────────────────────┴─────────────────────────────────┘

@@ -1,0 +1,11 @@
+{
+  "sent": 150,
+  "stopped_offset": 77,
+  "resumed_offset": 77,
+  "pause_seconds": 125.34,
+  "elapsed_seconds": 230.38,
+  "vacancies_per_minute": 85.69,
+  "vacancies_per_minute_with_pause": 39.07,
+  "final_group_lag": 0,
+  "final_end_to_end_lag": 0
+}
